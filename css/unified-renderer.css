@@ -1,0 +1,231 @@
+/* ---------------------------------------------------------
+   Unified Renderer – Base Card Styles
+--------------------------------------------------------- */
+/* TODO: migrate to data-domain scopin */
+.card {
+  position: relative;
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 8px;
+  font-family: serif;
+  color: #2b2b2b;
+}
+
+/* ---------------------------------------------------------
+   Domain-specific Card Styling
+--------------------------------------------------------- */
+
+/* Spell cards */
+.card[data-domain="spells"] {
+  background: #f5f0e6;
+  border: 1px solid #9b8b6a;
+}
+
+/* Magic-item cards */
+.card[data-domain="magic-items"] {
+  background: #e6f0f5;
+  border: 1px solid #6a8b9b;
+}
+
+/* ---------------------------------------------------------
+   Card Fields Block
+--------------------------------------------------------- */
+.card .card-fields p {
+  margin: 0.3rem 0;
+  font-size: 0.9rem;
+}
+
+/* ---------------------------------------------------------
+   Description Block
+--------------------------------------------------------- */
+.card .description {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+}
+
+/* ---------------------------------------------------------
+   Spell Icons (R / C flags for spells)
+--------------------------------------------------------- */
+.card[data-domain="spells"] .spell-icons {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  display: flex;
+  gap: 0.4rem;
+}
+
+.card[data-domain="spells"] .spell-icons .icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  font-size: 0.75rem;
+  font-weight: bold;
+  border-radius: 50%;
+  line-height: 1;
+  color: #fff;
+}
+
+.card[data-domain="spells"] .icon.ritual { background-color: #2b5dab; }
+.card[data-domain="spells"] .icon.concentration { background-color: #8b2f2f; }
+
+/* ---------------------------------------------------------
+   Domain-specific Card Styling
+--------------------------------------------------------- */
+
+/* Monsters only */
+.card[data-domain="monsters"] {
+  background: #fdf7e3;
+  border: 1px solid #7a5c2e;
+  border-radius: 6px;
+  padding: 1rem 1.25rem;
+  max-width: 42rem;
+  color: #2b1d0e;
+}
+
+/* Monster name + CR */
+.card[data-domain="monsters"] h2 {
+  font-size: 1.6rem;
+  margin: 0 0 0.25rem 0;
+  padding-bottom: 0.25rem;
+  border-bottom: 2px solid #7a5c2e;
+}
+
+/* Remove default card padding if any */
+.card[data-domain="monsters"] .description {
+  padding: 0;
+}
+
+/* Internal monster layout */
+.monster-card {
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+/* Meta line */
+.monster-meta {
+  font-style: italic;
+  margin-bottom: 0.5rem;
+}
+
+/* Defensive stats */
+.monster-defences {
+  margin-bottom: 0.5rem;
+}
+
+/* Ability strip */
+.monster-abilities .stat-line {
+  padding: 0.35rem 0;
+  border-top: 1px solid #7a5c2e;
+  border-bottom: 1px solid #7a5c2e;
+  font-weight: bold;
+  letter-spacing: 0.04em;
+}
+
+/* Actions */
+.monster-actions p {
+  margin: 0.15rem 0;
+  text-indent: -0.75rem;
+  padding-left: 0.75rem;
+  line-height: 1.25;
+}
+
+.monster-actions .action-name {
+  font-weight: bold;
+}
+.card[data-domain="monsters"] .monster-traits h3 {
+  margin: 0.5rem 0 0.25rem;
+  font-size: 1rem;
+  border-bottom: 1px solid var(--accent-colour);
+}
+
+.card[data-domain="monsters"] .monster-traits p {
+  margin: 0.15rem 0;
+  line-height: 1.25;
+  padding-left: 0.75rem;
+  text-indent: -0.75rem;
+}
+
+/* ---------------------------------------------------------
+   Monster Section Divider — tapered line with fallback
+--------------------------------------------------------- */
+.card[data-domain="monsters"] .monster-divider {
+  height: 6px; /* matches image height */
+  margin: 0.75rem 0;
+  opacity: 0.9;
+
+  /* Fallback: CSS tapered gradient */
+  background: linear-gradient(to right, transparent, #7a5c2e, transparent);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+
+  /* Primary: tapered line image (overrides fallback if loads) */
+  background-image: url("../images/style-images/TaperedLine.png"), linear-gradient(to right, transparent, #7a5c2e, transparent);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* ---------------------------------------------------------
+   Card Footer (Shared for all cards)
+--------------------------------------------------------- */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-top: 1rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #9b8b6a;
+  font-size: 0.85rem;
+  color: #3a3a3a;
+}
+
+.card-footer-left,
+.card-footer-right { flex: 1; }
+
+/* Sources List Styling */
+.card-footer-left .sources {
+  margin: 0;
+  padding: 0;
+}
+
+.card-footer-left .sources ul {
+  list-style-type: disc;
+  margin: 0.25rem 0 0 1.2rem;
+  padding: 0;
+}
+
+.card-footer-left .sources li { line-height: 1.3; }
+
+/* ---------------------------------------------------------
+   Sort Indicators
+--------------------------------------------------------- */
+
+.unified-table th.sortable {
+  cursor: pointer;
+  user-select: none;
+}
+
+.unified-table th .sort-indicator {
+  margin-left: 0.25em;
+  font-size: 0.8em;
+  opacity: 0.6;
+}
+
+.unified-table th.sorted-asc .sort-indicator::after {
+  content: "▲";
+}
+
+.unified-table th.sorted-desc .sort-indicator::after {
+  content: "▼";
+}
+
+/* ---------------------------------------------------------
+   Optional Future Domains
+--------------------------------------------------------- */
+/* Example: Monsters, Feats, etc. can use:
+.card[data-domain="monsters"] { background: #f0e6f5; border: 1px solid #8b6a9b; }
+*/

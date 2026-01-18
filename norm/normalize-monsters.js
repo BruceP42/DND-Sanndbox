@@ -13,7 +13,8 @@ import normalizationHeader from "./normalizationHeader.js";    //standard header
 const INPUT_PATH_SRD = path.resolve("./data/monsters-SRD.js");
 const INPUT_PATH_CUSTOM = path.resolve("./data/monsters-custom.js");
 
-const OUTPUT_PATH_SRD = path.resolve("./data/monsters.normalized.js");
+// Updated output paths to match the SRD vs Custom convention
+const OUTPUT_PATH_SRD = path.resolve("./data/monsters-SRD.normalized.js");
 const OUTPUT_PATH_CUSTOM = path.resolve("./data/monsters-custom.normalized.js");
 
 /* ---------------------------------------------------------

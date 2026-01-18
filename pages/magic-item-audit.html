@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Magic Item Data Audit</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 2rem;
+      background: #f5f5f5;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    .controls {
+      margin: 1rem 0;
+      text-align: center;
+    }
+
+    .summary {
+      margin-top: 0.5rem;
+      font-weight: bold;
+    }
+
+    .item-card {
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      background: #fff;
+      padding: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .issues {
+      color: red;
+      font-weight: bold;
+      margin-top: 0.5rem;
+    }
+
+    .passed {
+      color: green;
+      font-weight: bold;
+    }
+
+    /* Filtering */
+    body.show-failures-only .item-card[data-status="pass"] {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Magic Item Data Audit</h1>
+
+  <div class="controls">
+    <label>
+      <input type="checkbox" id="toggleFailures">
+      Show only magic items with issues
+    </label>
+    <div class="summary" id="summary"></div>
+  </div>
+
+  <div id="auditResults"></div>
+
+  <script type="module">
+    import magicItems from '../data/magic-items.normalized.js';
+    import { magicItemCard } from '../js/unified-renderer/templates/magicItemCard.js';
+
+    const auditResultsDiv = document.getElementById('auditResults');
+    const summaryDiv = document.getElementById('summary');
+    const toggle = document.getElementById('toggleFailures');
+
+    let total = 0;
+    let failures = 0;
+
+    const requiredFields = [
+      // Shared metadata
+      'id',
+      'sources',
+
+      // Magic item core
+      'name',
+      'magic_item_category',
+      'rarity',
+      'item_desc'
+    ];
+
+    magicItems.forEach(item => {
+      total++;
+
+      const cardDiv = document.createElement('div');
+      cardDiv.className = 'item-card';
+
+      let issues = [];
+
+      requiredFields.forEach(f => {
+        if (!(f in item)) {
+          issues.push(`Missing required field: ${f}`);
+        }
+      });
+
+      // Basic type sanity checks for required fields
+      if (Array.isArray(item.item_desc) === false) {
+        issues.push('item_desc must be an array of strings');
+      }
+
+      try {
+        cardDiv.innerHTML = magicItemCard(item);
+      } catch (e) {
+        issues.push(`Renderer error: ${e.message}`);
+      }
+
+      const issuesDiv = document.createElement('div');
+
+      if (issues.length) {
+        failures++;
+        cardDiv.dataset.status = 'fail';
+        issuesDiv.className = 'issues';
+        issuesDiv.innerHTML = issues.join('<br>');
+      } else {
+        cardDiv.dataset.status = 'pass';
+        issuesDiv.className = 'passed';
+        issuesDiv.textContent = 'All checks passed';
+      }
+
+      cardDiv.appendChild(issuesDiv);
+      auditResultsDiv.appendChild(cardDiv);
+    });
+
+    summaryDiv.textContent =
+      `Total: ${total} | With issues: ${failures} | Passing: ${total - failures}`;
+
+    toggle.addEventListener('change', () => {
+      document.body.classList.toggle(
+        'show-failures-only',
+        toggle.checked
+      );
+    });
+  </script>
+
+</body>
+</html>

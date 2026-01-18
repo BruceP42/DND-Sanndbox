@@ -1,4 +1,5 @@
-var MonstersCustom = [
+// RAW DATASET — EDITABLE
+export default [
   {
     "name": "Goblin Psi Brawler",
     "size": "Small",

@@ -1,4 +1,5 @@
-var jsonMagicItems = [
+// RAW DATASET — EDITABLE
+export default [
   {
     "name": "Adamantine Armor",
     "magic_item_category": "Armor",

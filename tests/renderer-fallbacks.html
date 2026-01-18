@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Unified Renderer – Fallback Tests</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 2rem;
+      background: #f5f5f5;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    h2 {
+      margin-top: 2.5rem;
+      border-bottom: 2px solid #ccc;
+      padding-bottom: 0.25rem;
+    }
+
+    .card-container {
+      margin-top: 1rem;
+    }
+
+    .note {
+      margin-top: 0.5rem;
+      font-size: 0.9rem;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Unified Renderer – Fallback Behavior Test</h1>
+
+  <p class="note">
+    This page renders synthetic objects with intentionally missing optional fields.
+    The renderer must not throw errors, render empty headers, or display undefined values.
+  </p>
+
+  <h2>Monster Card – Missing Optional Fields</h2>
+  <div id="monsterCard" class="card-container"></div>
+
+  <h2>Spell Card – Missing Optional Fields</h2>
+  <div id="spellCard" class="card-container"></div>
+
+  <h2>Magic Item Card – Missing Optional Fields</h2>
+  <div id="magicItemCard" class="card-container"></div>
+
+  <script type="module">
+    import { monsterCard } from '../js/unified-renderer/templates/monsterCard.js';
+    import { spellCard } from '../js/unified-renderer/templates/spellCard.js';
+    import { magicItemCard } from '../js/unified-renderer/templates/magicItemCard.js';
+
+    /* -----------------------------
+       Monster – Optional fields missing:
+       - reactions
+       - legendary_actions
+       - damage_immunities
+    ------------------------------ */
+    const monsterFallback = {
+      id: 'fallback-monster',
+      name: 'Fallback Test Beast',
+      creature_type: 'beast',
+      size: 'Medium',
+      alignment: 'unaligned',
+      ac: 12,
+      hp: 19,
+      hit_dice: '3d8+6',
+      speed: { walk: '30 ft.' },
+      stats: {
+        str: 12,
+        dex: 14,
+        con: 14,
+        int: 2,
+        wis: 10,
+        cha: 5
+      },
+      senses: {},
+      languages: '-',
+      cr: '1/2',
+      sources: []
+    };
+
+    /* -----------------------------
+       Spell – Optional fields missing:
+       - higher_level
+       - damage
+       - material
+    ------------------------------ */
+    const spellFallback = {
+      name: 'Fallback Spell',
+      level: 1,
+      school: 'Evocation',
+      casting_time: '1 action',
+      range: '60 feet',
+      components: ['V', 'S'],
+      duration: 'Instantaneous',
+      concentration: false,
+      ritual: false,
+      spell_desc: [
+        'This spell exists solely to test renderer fallback behavior.'
+      ],
+      classes: ['Wizard']
+    };
+
+    /* -----------------------------
+       Magic Item – Optional fields missing:
+       - attunement_restrictions
+       - charges
+    ------------------------------ */
+    const magicItemFallback = {
+      name: 'Fallback Amulet',
+      magic_item_category: 'Wondrous Item',
+      rarity: 'Uncommon',
+      attunement: false,
+      item_desc: [
+        'A simple amulet created to verify graceful renderer fallbacks.'
+      ]
+    };
+
+    /* -----------------------------
+       Render Cards
+    ------------------------------ */
+    try {
+      document.getElementById('monsterCard').innerHTML =
+        monsterCard(monsterFallback);
+    } catch (e) {
+      console.error('Monster renderer error:', e);
+    }
+
+    try {
+      document.getElementById('spellCard').innerHTML =
+        spellCard(spellFallback);
+    } catch (e) {
+      console.error('Spell renderer error:', e);
+    }
+
+    try {
+      document.getElementById('magicItemCard').innerHTML =
+        magicItemCard(magicItemFallback);
+    } catch (e) {
+      console.error('Magic item renderer error:', e);
+    }
+  </script>
+
+</body>
+</html>

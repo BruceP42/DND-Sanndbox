@@ -1,0 +1,118 @@
+/* ---------------------------------------------------------
+   Unified Renderer – Spell Card (Baseline)
+   Temporary / Test CSS
+   Use before creation of baseCard template
+--------------------------------------------------------- */
+
+.card.spell-card {
+  position: relative;
+
+  padding: 1rem;
+  margin: 1rem 0;
+
+  background: #f5f0e6;
+  border: 1px solid #9b8b6a;
+  border-radius: 8px;
+
+  color: #2b2b2b;
+  font-family: serif;
+}
+
+/* ---------------------------------------------------------
+   Magic Item Card Styling
+--------------------------------------------------------- */
+
+.card.magic-item-card {
+  position: relative;
+
+  padding: 1rem;
+  margin: 1rem 0;
+
+  background: #e6f5f0; /* subtle greenish-blue for magic items */
+  border: 1px solid #6a9b8b; /* slightly darker than background */
+  border-radius: 8px;
+
+  color: #2b2b2b;
+  font-family: serif;
+
+  /* Optional shadow to make items pop against spell cards */
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+}
+
+/* ---------------------------------------------------------
+   Spell Icons (R / C flags)
+--------------------------------------------------------- */
+
+.spell-icons {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+
+  display: flex;
+  gap: 0.4rem;
+}
+
+.spell-icons .icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 1.5rem;
+  height: 1.5rem;
+
+  font-size: 0.75rem;
+  font-weight: bold;
+
+  border-radius: 50%;
+  background-color: #3a3a3a;
+  color: #ffffff;
+
+  line-height: 1;
+}
+
+/* Optional differentiation */
+.icon.ritual {
+  background-color: #2b5dab;
+}
+
+.icon.concentration {
+  background-color: #8b2f2f;
+}
+
+/* ---------------------------------------------------------
+   Card Footer (Shared Across All Domains)
+--------------------------------------------------------- */
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  margin-top: 1rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #9b8b6a;
+
+  font-size: 0.85rem;
+  color: #3a3a3a;
+}
+
+.card-footer-left,
+.card-footer-right {
+  flex: 1;
+}
+
+/* Sources list styling */
+.card-footer-left .sources {
+  margin: 0;
+  padding: 0;
+}
+
+.card-footer-left .sources ul {
+  list-style-type: disc;
+  margin: 0.25rem 0 0 1.2rem;
+  padding: 0;
+}
+
+.card-footer-left .sources li {
+  line-height: 1.3;
+}

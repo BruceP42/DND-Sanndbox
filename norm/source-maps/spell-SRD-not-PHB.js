@@ -1,0 +1,22 @@
+[
+  "acid_arrow",
+  "arcane_hand",
+  "arcane_sword",
+  "arcanists_magic_aura",
+  "black_tentacles",
+  "branding_smite",
+  "demiplane",
+  "faithful_hound",
+  "hideous_laughter",
+  "instant_summons",
+  "irresistible_dance",
+  "magnificent_mansion",
+  "maze",
+  "move_earth",
+  "private_sanctum",
+  "resilient_sphere",
+  "secret_chest",
+  "seeming",
+  "telepathic_bond",
+  "tiny_hut"
+]

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Monster Data Audit</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 2rem;
+      background: #f5f5f5;
+    }
+
+    h1 {
+      text-align: center;
+    }
+
+    .controls {
+      margin: 1rem 0;
+      text-align: center;
+    }
+
+    .summary {
+      margin-top: 0.5rem;
+      font-weight: bold;
+    }
+
+    .monster-card {
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      background: #fff;
+      padding: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    .issues {
+      color: red;
+      font-weight: bold;
+      margin-top: 0.5rem;
+    }
+
+    .passed {
+      color: green;
+      font-weight: bold;
+    }
+
+    /* Filtering */
+    body.show-failures-only .monster-card[data-status="pass"] {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Monster Data Audit</h1>
+
+  <div class="controls">
+    <label>
+      <input type="checkbox" id="toggleFailures">
+      Show only monsters with issues
+    </label>
+    <div class="summary" id="summary"></div>
+  </div>
+
+  <div id="auditResults"></div>
+
+  <script type="module">
+    import monsters from '../data/monsters.normalized.js';
+    import { monsterCard } from '../js/unified-renderer/templates/monsterCard.js';
+    import { getXPFromCR } from '../js/crxp-helpers.js';
+
+    const auditResultsDiv = document.getElementById('auditResults');
+    const summaryDiv = document.getElementById('summary');
+    const toggle = document.getElementById('toggleFailures');
+
+    let total = 0;
+    let failures = 0;
+
+    const requiredFields = [
+      // Shared metadata
+      'id',
+      'sources',
+    
+      // Monster core
+      'name',
+      'creature_type',
+      'size',
+      'alignment',
+      'ac',
+      'hp',
+      'hit_dice',
+      'speed',
+      'stats',
+      'cr'
+    ];
+
+    monsters.forEach(monster => {
+      total++;
+
+      const cardDiv = document.createElement('div');
+      cardDiv.className = 'monster-card';
+
+      let issues = [];
+
+      requiredFields.forEach(f => {
+        if (!(f in monster)) {
+          issues.push(`Missing required field: ${f}`);
+        }
+      });
+
+      try {
+        cardDiv.innerHTML = monsterCard(monster);
+      } catch (e) {
+        issues.push(`Renderer error: ${e.message}`);
+      }
+
+      const issuesDiv = document.createElement('div');
+
+      if (issues.length) {
+        failures++;
+        cardDiv.dataset.status = 'fail';
+        issuesDiv.className = 'issues';
+        issuesDiv.innerHTML = issues.join('<br>');
+      } else {
+        cardDiv.dataset.status = 'pass';
+        issuesDiv.className = 'passed';
+        issuesDiv.textContent = 'All checks passed';
+      }
+
+      cardDiv.appendChild(issuesDiv);
+      auditResultsDiv.appendChild(cardDiv);
+    });
+
+    summaryDiv.textContent =
+      `Total: ${total} | With issues: ${failures} | Passing: ${total - failures}`;
+
+    toggle.addEventListener('change', () => {
+      document.body.classList.toggle(
+        'show-failures-only',
+        toggle.checked
+      );
+    });
+  </script>
+
+</body>
+</html>

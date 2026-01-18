@@ -1,4 +1,5 @@
-var MagicItemsCustom = [
+// RAW DATASET — EDITABLE
+export default [
   {
     "name": "Ring of Impeccable Grooming",
     "magic_item_category": "Ring",

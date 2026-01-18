@@ -1,9 +1,11 @@
 /**
  * Normalize a legacy spell dataset to schema v1.0
  * @param {Array} legacySpells
+ * @param {Object} options
+ * @param {boolean} options.fromSRD - true if the dataset is from SRD
  * @returns {Array} normalizedSpells
  */
-export default function normalizeSpells(legacySpells) {
+export default function normalizeSpells(legacySpells, { fromSRD = false } = {}) {
   if (!Array.isArray(legacySpells)) {
     throw new Error("Expected an array of spells.");
   }
@@ -12,21 +14,31 @@ export default function normalizeSpells(legacySpells) {
     // Deep copy to avoid mutating original
     const s = { ...spell };
 
-    // Add required fields if missing
+    // Add required type if missing
     if (!s.type) s.type = "spell";
-    
+
     // Rename desc → spell_desc
     if (s.desc) {
       s.spell_desc = s.desc;
       delete s.desc;
     }
 
-    if (!s.higher_level) s.higher_level = ""; // blank string if missing
+    // Ensure higher_level is always an array of strings
+    if (Array.isArray(s.higher_level)) {
+      s.higher_level = s.higher_level.map(String);
+    } else if (typeof s.higher_level === "string" && s.higher_level.trim()) {
+      s.higher_level = [s.higher_level];
+    } else {
+      s.higher_level = [];
+    }
 
-    // Ensure sources array exists and page is a string
-    if (!Array.isArray(s.sources)) s.sources = [{ source: "Unknown", page: "" }];
+    // Ensure sources array exists and normalize its contents
+    if (!Array.isArray(s.sources)) {
+      // Use "SRD" if from SRD dataset, "Custom" otherwise
+      s.sources = [{ source: fromSRD ? "SRD" : "Custom", page: "" }];
+    }
     s.sources = s.sources.map(src => ({
-      source: src.source || "Unknown",
+      source: src.source || (fromSRD ? "SRD" : "Custom"),
       page: typeof src.page === "string" ? src.page : ""
     }));
 

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Unified Renderer Test</title>
+  <link rel="stylesheet" href="../css/unified-renderer.css">
+</head>
+<body>
+  <h1>Unified Renderer Test</h1>
+
+  <h2>Sample Spell Card</h2>
+  <div id="spell-card-container"></div>
+
+  <h2>Sample Monster Card</h2>
+  <div id="monster-card-container"></div>
+
+  <h2>Sample Magic Item Card</h2>
+  <div id="magic-item-card-container"></div>
+
+  <h2>Unified Sortable Table Renderer (Schema-Based)</h2>
+  <div id="unified-sortable-tables"></div>
+
+  <h2>Sample Tables</h2>
+  <div id="tables-container"></div>
+
+<script type="module">
+  import * as Spells from '../data/spells.normalized.js';
+  import * as Monsters from '../data/monsters.normalized.js';
+  import * as MagicItems from '../data/magic-items.normalized.js';
+
+  import { formatCR } from '../js/crxp-helpers.js';
+  import { SIZE_ORDER } from '../js/sort-maps.js';
+  import { RARITY_ORDER } from '../js/sort-maps.js';
+  import {
+    renderUnifiedTableHTML,
+    bindUnifiedTableSorting,
+    attachRowData
+  } from '../js/unified-renderer/unifiedTable.js';
+
+  const container = document.getElementById('unified-sortable-tables');
+
+  // ----- Spells -----
+  const spellTableSchema = [
+    { key: 'name', label: 'Name', sortable: true },
+    { key: 'level', label: 'Level', sortable: true },
+    { key: 'school', label: 'School', sortable: true },
+    { key: 'classes', label: 'Class', sortable: false }
+  ];
+
+  container.innerHTML += '<h3>Spells</h3>';
+  container.innerHTML += renderUnifiedTableHTML(Spells.default, spellTableSchema);
+
+  // ----- Monsters -----
+  const monsterTableSchema = [
+    {
+      key: 'name',
+      label: 'Name',
+      sortable: true,
+      defaultSort: 'asc'
+    },
+    {
+      key: 'size',
+      label: 'Size',
+      sortable: true,
+      sortValue: value => SIZE_ORDER[value] ?? 999
+    },
+    { key: 'creature_type', label: 'Type', sortable: true },
+    {
+      key: 'cr',
+      label: 'CR',
+      sortable: true,
+      formatter: value => formatCR(value),
+      sortValue: value => value
+    }
+  ];
+
+  container.innerHTML += '<h3>Monsters</h3>';
+  container.innerHTML += renderUnifiedTableHTML(Monsters.default, monsterTableSchema);
+
+  // ----- Magic Items -----
+  const magicItemTableSchema = [
+    { key: 'name', label: 'Name', sortable: true },
+    { key: 'magic_item_category', label: 'Category', sortable: true },
+    {
+      key: 'rarity',
+      label: 'Rarity',
+      sortable: true,
+      sortValue: value => RARITY_ORDER[value] ?? 999
+    },
+    { key: 'attunement', label: 'Attunement', sortable: true }
+  ];
+
+  container.innerHTML += '<h3>Magic Items</h3>';
+  container.innerHTML += renderUnifiedTableHTML(MagicItems.default, magicItemTableSchema);
+
+  // ----- Bind sorting -----
+  container.querySelectorAll('table.unified-table').forEach((table, index) => {
+    const schemas = [spellTableSchema, monsterTableSchema, magicItemTableSchema];
+    attachRowData(table, [Spells.default, Monsters.default, MagicItems.default][index]);
+    bindUnifiedTableSorting(table, schemas[index]);
+  });
+</script>
+</body>
+</html>

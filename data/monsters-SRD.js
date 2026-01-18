@@ -1,4 +1,5 @@
-var jsonMonsters = [
+// RAW DATASET — EDITABLE
+export default [
   {
     "name": "Aboleth",
     "size": "Large",

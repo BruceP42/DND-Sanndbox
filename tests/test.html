@@ -1,0 +1,59 @@
+    <div class="card spell-card">
+      <div class="spell-icons">
+        ${spell.ritual ? '<span class="icon ritual" title="Ritual">R</span>' : ''}
+        ${spell.concentration ? '<span class="icon concentration" title="Concentration">C</span>' : ''}
+      </div>
+
+      <h2>${spell.name ?? 'Unknown Spell'}</h2>
+
+      <p><strong>Level:</strong> ${spell.level ?? 'N/A'} |
+         <strong>School:</strong> ${spell.school ?? 'N/A'}</p>
+
+      <p><strong>Casting Time:</strong> ${spell.casting_time ?? 'N/A'} |
+         <strong>Range:</strong> ${spell.range ?? 'N/A'}</p>
+
+      <p><strong>Components:</strong> ${renderList(spell.components)}
+        ${spell.material ? `(<span class="material">${spell.material}</span>)` : ''}
+      </p>
+
+      <p><strong>Duration:</strong> ${spell.duration ?? 'N/A'}
+        ${spell.concentration ? ' (Concentration)' : ''}
+        ${spell.ritual ? ' (Ritual)' : ''}
+      </p>
+
+      <div class="description">
+        <p>${renderText(spell.spell_desc)}</p>
+          ${
+                      Array.isArray(spell.higher_level) && spell.higher_level.length > 0
+                        ? `<p><em>At Higher Levels:</em> ${renderText(spell.higher_level)}</p>`
+                        : ''
+                    }
+                </div>
+          
+                <p><strong>Classes:</strong> ${renderList(spell.classes)}</p>
+          
+                ${
+            Array.isArray(spell.sources) && spell.sources.length > 0
+              ? `
+                <div class="sources">
+                  <strong>${spell.sources.length > 1 ? 'Sources:' : 'Source:'}</strong>
+                  <ul>
+                    ${spell.sources
+                      .map(
+                        s =>
+                          `<li>${s.source}${s.page ? `, p. ${s.page}` : ''}</li>`
+                      )
+                      .join('')
+                    }
+                  </ul>
+                </div>
+              `
+              : ''
+          }
+  <div class="card-footer" data-footer-version="1.0">
+    <div class="card-footer-left"></div>
+    <div class="card-footer-right"></div>
+  </div>
+</div>
+
+    </div>

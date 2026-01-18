@@ -16,3 +16,11 @@ node_modules/
 # Ignore OS-specific files
 .BIN/
 *.lnk
+data/spells-SRD-V10.js
+data/spells-SRD-with-PHB.js
+data/spells-SRD.normalizedV10.js
+data/spells-SRD.js
+data/spells-SRD.js
+data/spells-SRD-V10.js
+data/spells-SRD-with-PHB.js
+data/spells-SRD.normalizedV10.js

@@ -1,43 +1,31 @@
 // loadDataset.js
-// This script loads the dataset using a VM and exposes it for validate-schema.js
-
-import fs from "fs";
-import vm from "vm";
+import path from "path";
+import { pathToFileURL } from "url";
 
 /**
- * Load a dataset defined as:
- *   var someName = [ ... ];
+ * Dynamically load an ES module dataset and return its default export.
  *
- * This will:
- *  - run the file inside a sandbox
- *  - detect the single global variable
- *  - return its value (must be an array)
+ * @param {string} filePath - Absolute or relative path to dataset file
+ * @returns {Promise<Array>} dataset
  */
-export default function loadDataset(filepath) {
-  const code = fs.readFileSync(filepath, "utf8");
+export default async function loadDataset(filePath) {
+  const resolvedPath = path.resolve(filePath);
+  const fileUrl = pathToFileURL(resolvedPath).href;
 
-  // A blank sandbox where the dataset will run
-  const sandbox = {};
-  vm.createContext(sandbox);
-
-  // Run the dataset file (creates a variable in sandbox)
-  vm.runInContext(code, sandbox);
-
-  // Identify whatever global variable was created
-  const keys = Object.keys(sandbox);
-
-  if (keys.length !== 1) {
-    throw new Error(
-      `${filepath}: Expected exactly 1 global variable, found ${keys.length} (${keys})`
-    );
+  let module;
+  try {
+    module = await import(fileUrl);
+  } catch (err) {
+    throw new Error(`Failed to import dataset at ${resolvedPath}: ${err.message}`);
   }
 
-  const varName = keys[0];
-  const data = sandbox[varName];
-
-  if (!Array.isArray(data)) {
-    throw new Error(`${filepath}: Global variable ${varName} is not an array.`);
+  if (!module.default) {
+    throw new Error(`Dataset at ${resolvedPath} has no default export.`);
   }
 
-  return data;
+  if (!Array.isArray(module.default)) {
+    throw new Error(`Default export in ${resolvedPath} is not an array.`);
+  }
+
+  return module.default;
 }

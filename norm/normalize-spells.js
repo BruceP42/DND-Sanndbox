@@ -1,82 +1,98 @@
 // norm/normalize-spells.js
+// Normalize raw spell datasets into schema-compliant, read-only artifacts
 
 import fs from "fs";
 import path from "path";
-import normalizeSpells from "./normalizeSpells.js";          // default export: normalization function
-import loadDataset from "../loadDataset.js";                 // default export: dataset loader
-import normalizationHeader from "./normalizationHeader.js";  // standard header added to normalized files
+
+import loadDataset from "../loadDataset.js";
+import normalizeSpells from "./normalizeSpells.js";
+import normalizationHeader from "./normalizationHeader.js";
 
 /* ---------------------------------------------------------
    PATHS
 --------------------------------------------------------- */
-const INPUT_PATH_SRD = path.resolve("./data/spells-SRD.js");
+const INPUT_PATH_SRD = path.resolve("./data/spells-SRD-with-PHB.js");
 const INPUT_PATH_CUSTOM = path.resolve("./data/spells-custom.js");
 
-const OUTPUT_PATH_SRD = path.resolve("./data/spells.normalized.js");
+const OUTPUT_PATH_SRD = path.resolve("./data/spells-SRD.normalized.js");
 const OUTPUT_PATH_CUSTOM = path.resolve("./data/spells-custom.normalized.js");
 
 /* ---------------------------------------------------------
-   LOAD LEGACY DATA
+   MAIN
 --------------------------------------------------------- */
-let legacySpellsSRD, legacySpellsCustom;
+async function run() {
+  let legacySpellsSRD;
+  let legacySpellsCustom;
 
-try {
-  legacySpellsSRD = loadDataset(INPUT_PATH_SRD);
-} catch (err) {
-  console.error(`Failed to load SRD dataset: ${err.message}`);
-  process.exit(1);
-}
+  /* -----------------------------------------------------
+     LOAD RAW DATASETS
+  ----------------------------------------------------- */
+  try {
+    legacySpellsSRD = await loadDataset(INPUT_PATH_SRD);
+    console.log(`✓ Loaded SRD spells (${legacySpellsSRD.length})`);
+  } catch (err) {
+    console.error(`✗ Failed to load SRD dataset: ${err.message}`);
+    process.exit(1);
+  }
 
-try {
-  legacySpellsCustom = loadDataset(INPUT_PATH_CUSTOM);
-} catch (err) {
-  console.error(`Failed to load Custom dataset: ${err.message}`);
-  process.exit(1);
+  try {
+    legacySpellsCustom = await loadDataset(INPUT_PATH_CUSTOM);
+    console.log(`✓ Loaded Custom spells (${legacySpellsCustom.length})`);
+  } catch (err) {
+    console.error(`✗ Failed to load Custom dataset: ${err.message}`);
+    process.exit(1);
+  }
+
+  /* -----------------------------------------------------
+     NORMALIZE
+  ----------------------------------------------------- */
+  let normalizedSpellsSRD;
+  let normalizedSpellsCustom;
+
+  try {
+    normalizedSpellsSRD = normalizeSpells(legacySpellsSRD);
+  } catch (err) {
+    console.error(`✗ Normalization error (SRD): ${err.message}`);
+    process.exit(1);
+  }
+
+  try {
+    normalizedSpellsCustom = normalizeSpells(legacySpellsCustom);
+  } catch (err) {
+    console.error(`✗ Normalization error (Custom): ${err.message}`);
+    process.exit(1);
+  }
+
+  /* -----------------------------------------------------
+     WRITE OUTPUT FILES (READ-ONLY ARTIFACTS)
+  ----------------------------------------------------- */
+  try {
+    const outputSRD =
+      normalizationHeader({
+        generator: "norm/normalize-spells.js",
+        source: "spells-SRD-with-PHB.js"
+      }) +
+      `export default ${JSON.stringify(normalizedSpellsSRD, null, 2)};\n`;
+
+    fs.writeFileSync(OUTPUT_PATH_SRD, outputSRD, "utf8");
+    console.log(`✓ Wrote normalized SRD spells → ${OUTPUT_PATH_SRD}`);
+
+    const outputCustom =
+      normalizationHeader({
+        generator: "norm/normalize-spells.js",
+        source: "spells-custom.js"
+      }) +
+      `export default ${JSON.stringify(normalizedSpellsCustom, null, 2)};\n`;
+
+    fs.writeFileSync(OUTPUT_PATH_CUSTOM, outputCustom, "utf8");
+    console.log(`✓ Wrote normalized Custom spells → ${OUTPUT_PATH_CUSTOM}`);
+  } catch (err) {
+    console.error(`✗ Failed to write output files: ${err.message}`);
+    process.exit(1);
+  }
 }
 
 /* ---------------------------------------------------------
-   NORMALIZE
+   EXECUTE
 --------------------------------------------------------- */
-let normalizedSpellsSRD, normalizedSpellsCustom;
-
-try {
-  normalizedSpellsSRD = normalizeSpells(legacySpellsSRD);
-} catch (err) {
-  console.error(`Normalization error (SRD): ${err.message}`);
-  process.exit(1);
-}
-
-try {
-  normalizedSpellsCustom = normalizeSpells(legacySpellsCustom);
-} catch (err) {
-  console.error(`Normalization error (Custom): ${err.message}`);
-  process.exit(1);
-}
-
-/* ---------------------------------------------------------
-   WRITE OUTPUT (NON-DESTRUCTIVE)
---------------------------------------------------------- */
-try {
-  const outputSRD =
-    normalizationHeader({
-      generator: "norm/normalize-spells.js",
-      source: "spells-SRD.js"
-    }) +
-    `export default ${JSON.stringify(normalizedSpellsSRD, null, 2)};\n`;
-
-  fs.writeFileSync(OUTPUT_PATH_SRD, outputSRD, "utf8");
-  console.log(`✓ Spells SRD normalized → ${OUTPUT_PATH_SRD}`);
-
-  const outputCustom =
-    normalizationHeader({
-      generator: "norm/normalize-spells.js",
-      source: "spells-custom.js"
-    }) +
-    `export default ${JSON.stringify(normalizedSpellsCustom, null, 2)};\n`;
-
-  fs.writeFileSync(OUTPUT_PATH_CUSTOM, outputCustom, "utf8");
-  console.log(`✓ Spells Custom normalized → ${OUTPUT_PATH_CUSTOM}`);
-} catch (err) {
-  console.error(`Failed to write output files: ${err.message}`);
-  process.exit(1);
-}
+run();

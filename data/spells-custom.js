@@ -1,4 +1,5 @@
-var SpellsCustom = [
+// RAW DATASET — EDITABLE
+export default [
   {
     "name": "Ambush Prey",
     "level": 2,
