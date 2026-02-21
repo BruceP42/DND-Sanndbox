@@ -1,85 +1,125 @@
-// dataset-loader.js
-// Unified loader for all SRD + Custom dataset pairs
-// Supports optional normalization / schema enforcement
+// loaders/dataset-loader.js
+// Version 2.0
+// Unified loader for SRD + Custom datasets
+// Applies mandatory normalization and enforcement
+// Phase 5–compliant: loaders never emit unnormalized data
+
+import { enforceNormalization } from "../norm/helpers/enforcement.js";
 
 /**
- * Load and merge datasets from global variables and optionally normalize each entry.
+ * Load, merge, normalize, and enforce a dataset.
  *
- * @param {string} baseVarName   Global SRD variable name (e.g. "jsonSpells")
- * @param {string} customVarName Global Custom variable name (e.g. "SpellsCustom")
- * @param {function} [normalizeFn] Optional per-entry normalizer function
- * @returns {Array} Merged + normalized array
+ * @param {Object} options
+ * @param {string} options.baseVarName   Global SRD variable name (e.g. "jsonSpells")
+ * @param {string} options.customVarName Global Custom variable name (e.g. "SpellsCustom")
+ * @param {function} options.normalizeFn Mandatory per-entry normalizer
+ * @param {string} options.domain        Domain name for enforcement ("spell", "monster", etc.)
+ * @returns {Array} Fully normalized and enforced dataset
  */
-function loadDataset(baseVarName, customVarName, normalizeFn = null) {
+export function loadDataset({
+  baseVarName,
+  customVarName,
+  normalizeFn,
+  domain
+}) {
+  if (typeof normalizeFn !== "function") {
+    throw new Error(
+      `[dataset-loader] normalizeFn is required and must be a function (${domain})`
+    );
+  }
 
-  const baseRaw = Array.isArray(window[baseVarName]) ? window[baseVarName] : [];
-  const customRaw = Array.isArray(window[customVarName]) ? window[customVarName] : [];
+  if (!domain) {
+    throw new Error(
+      "[dataset-loader] domain is required for enforcement"
+    );
+  }
 
-  if (!window[baseVarName]) 
+  const baseRaw = Array.isArray(window[baseVarName])
+    ? window[baseVarName]
+    : [];
+
+  const customRaw = Array.isArray(window[customVarName])
+    ? window[customVarName]
+    : [];
+
+  if (!window[baseVarName]) {
     console.warn(`[dataset-loader] Dataset not found: ${baseVarName}`);
-  if (!window[customVarName]) 
+  }
+
+  if (!window[customVarName]) {
     console.warn(`[dataset-loader] Dataset not found: ${customVarName}`);
+  }
 
   const merged = [...baseRaw, ...customRaw];
 
-  // --- Normalization phase ----------------------------------------------
-  let normalized = merged;
+  // --- Mandatory normalization + enforcement -----------------------------
 
-  if (typeof normalizeFn === "function") {
-    normalized = merged.map((entry, i) => {
-      try {
-        return normalizeFn(entry);
-      } catch (err) {
-        console.warn(`[dataset-loader] Normalization error in ${baseVarName}/${customVarName} index ${i}`, err, entry);
-        return entry; // keep it raw, but warn
-      }
+  const normalized = merged.map((entry, index) => {
+    const normalizedEntry = normalizeFn(entry);
+
+    // Fail fast on any contract violation
+    enforceNormalization(normalizedEntry, {
+      domain,
+      index,
+      source: `${baseVarName}/${customVarName}`
     });
-  }
 
-  console.log(`[dataset-loader] Loaded "${baseVarName}" + "${customVarName}": `
-    + `${baseRaw.length} SRD + ${customRaw.length} custom = ${merged.length} total`
-    + `${normalizeFn ? " (normalized)" : ""}`);
+    return normalizedEntry;
+  });
+
+  console.log(
+    `[dataset-loader] Loaded "${domain}": `
+    + `${baseRaw.length} SRD + ${customRaw.length} custom `
+    + `= ${normalized.length} total (normalized & enforced)`
+  );
 
   return normalized;
 }
 
 /* ============================================================
-   CONVENIENCE LOADERS — using normalization rules per dataset
+   CONVENIENCE LOADERS — domain-specific entry points
    ============================================================ */
 
-function loadSpells() {
-  return loadDataset(
-    "jsonSpells",
-    "SpellsCustom",
-    DnDHelpers.normalizeSpellEntry || null
-  );
+import { normalizeSpellEntry } from "../norm/spells/normalizeSpellEntry.js";
+import { normalizeMonsterEntry } from "../norm/monsters/normalizeMonsterEntry.js";
+import { normalizeMagicItemEntry } from "../norm/magic-items/normalizeMagicItemEntry.js";
+
+export function loadSpells() {
+  return loadDataset({
+    baseVarName: "jsonSpells",
+    customVarName: "SpellsCustom",
+    normalizeFn: normalizeSpellEntry,
+    domain: "spell"
+  });
 }
 
-function loadMagicItems() {
-  return loadDataset(
-    "jsonMagicItems",
-    "MagicItemsCustom",
-    DnDHelpers.normalizeMagicItemEntry || null
-  );
+export function loadMonsters() {
+  return loadDataset({
+    baseVarName: "jsonMonsters",
+    customVarName: "MonstersCustom",
+    normalizeFn: normalizeMonsterEntry,
+    domain: "monster"
+  });
 }
 
-function loadMonsters() {
-  return loadDataset(
-    "jsonMonsters",
-    "MonstersCustom",
-    DnDHelpers.normalizeMonsterEntry || null
-  );
+export function loadMagicItems() {
+  return loadDataset({
+    baseVarName: "jsonMagicItems",
+    customVarName: "MagicItemsCustom",
+    normalizeFn: normalizeMagicItemEntry,
+    domain: "magic-item"
+  });
 }
 
-// Future datasets can use the same structure:
 /*
-function loadNpcs() {
-  return loadDataset("jsonNpcs", "NpcsCustom", DnDHelpers.normalizeNpcEntry);
-}
-function loadFeats() {
-  return loadDataset("jsonFeats", "FeatsCustom", DnDHelpers.normalizeFeatEntry);
-}
-function loadRaces() {
-  return loadDataset("jsonRaces", "RacesCustom", DnDHelpers.normalizeRaceEntry);
+Future datasets must follow the same pattern:
+
+export function loadFeats() {
+  return loadDataset({
+    baseVarName: "jsonFeats",
+    customVarName: "FeatsCustom",
+    normalizeFn: normalizeFeatEntry,
+    domain: "feat"
+  });
 }
 */

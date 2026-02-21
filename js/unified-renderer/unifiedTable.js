@@ -1,148 +1,129 @@
-// unifiedTable.js
+// js/unified-renderer/unifiedTable.js
+// version V2.0
+// Unified schema-driven table renderer with sorting (Phase 5)
 
 /**
- * Generates HTML for a sortable, schema-driven table.
+ * Authority:
+ * - UI-level schema enforcement
+ * - Presentation formatting
+ * - Client-side sorting
  *
- * @param {Array<Object>} data
- * @param {Array<Object>} schema
- * @returns {string}
+ * This module does NOT:
+ * - Normalize data
+ * - Infer schema
+ * - Mutate datasets
  */
-/**
- * Validates schema structure and compatibility with data.
- * Developer-facing warnings only.
- */
-function validateSchemaAndData(schema, data) {
-  validateSchema(schema);
-  validateDefaultSort(schema);
-  validateDataAgainstSchema(schema, data);
-}
 
-function validateSchema(schema) {
-  if (!Array.isArray(schema)) {
-    console.warn('Table schema is not an array:', schema);
-    return;
+function assertValidSchema(schema) {
+  if (!Array.isArray(schema) || schema.length === 0) {
+    throw new Error("[unifiedTable] schema[] is required and must be non-empty");
   }
 
   schema.forEach((col, index) => {
-    if (!col || typeof col !== 'object') {
-      console.warn(`Schema entry at index ${index} is not an object`, col);
-      return;
+    if (!col || typeof col !== "object") {
+      throw new Error(`Schema entry at index ${index} is not an object`);
     }
 
     if (!col.key) {
-      console.warn(`Schema column at index ${index} is missing "key"`, col);
+      throw new Error(`Schema column at index ${index} is missing required "key"`);
     }
 
     if (!col.label) {
-      console.warn(`Schema column "${col.key}" is missing "label"`);
+      throw new Error(`Schema column "${col.key}" is missing required "label"`);
     }
 
-    if (col.sortable && col.sortValue && typeof col.sortValue !== 'function') {
-      console.warn(`sortValue for "${col.key}" must be a function`);
+    if (col.sortable && col.sortValue && typeof col.sortValue !== "function") {
+      throw new Error(`sortValue for "${col.key}" must be a function`);
     }
 
-    if (col.formatter && typeof col.formatter !== 'function') {
-      console.warn(`formatter for "${col.key}" must be a function`);
+    if (col.formatter && typeof col.formatter !== "function") {
+      throw new Error(`formatter for "${col.key}" must be a function`);
     }
 
-    if (col.defaultSort && !['asc', 'desc'].includes(col.defaultSort)) {
-      console.warn(
-        `defaultSort for "${col.key}" must be "asc" or "desc":`,
-        col.defaultSort
+    if (
+      col.defaultSort &&
+      !["asc", "desc"].includes(col.defaultSort)
+    ) {
+      throw new Error(
+        `defaultSort for "${col.key}" must be "asc" or "desc"`
       );
     }
   });
-}
 
-function validateDefaultSort(schema) {
-  const defaults = schema.filter(col => col.defaultSort);
-
+  const defaults = schema.filter(c => c.defaultSort);
   if (defaults.length > 1) {
     console.warn(
-      'Multiple defaultSort columns defined:',
+      "[unifiedTable] Multiple defaultSort columns defined:",
       defaults.map(c => c.key)
     );
   }
-
-  defaults.forEach(col => {
-    if (!col.sortable) {
-      console.warn(
-        `Column "${col.key}" defines defaultSort but is not sortable`
-      );
-    }
-  });
 }
 
-function validateDataAgainstSchema(schema, data) {
+function warnOnDataMismatch(schema, data) {
   if (!Array.isArray(data) || data.length === 0) return;
 
-  const sampleSize = Math.min(5, data.length);
-  const sample = data.slice(0, sampleSize);
-
-  sample.forEach((entry, rowIndex) => {
-    if (!entry || typeof entry !== 'object') {
-      console.warn(`Row ${rowIndex} is not an object`, entry);
-      return;
-    }
+  data.slice(0, 5).forEach((entry, rowIndex) => {
+    if (!entry || typeof entry !== "object") return;
 
     schema.forEach(col => {
       if (!(col.key in entry)) {
         console.warn(
-          `Row ${rowIndex} is missing key "${col.key}"`,
-          entry
+          `[unifiedTable] Row ${rowIndex} missing key "${col.key}"`
         );
       }
     });
   });
 }
- 
+
 export function renderUnifiedTableHTML(data, schema) {
-  validateSchemaAndData(schema, data);
-  if (!Array.isArray(data) || data.length === 0) {
+  assertValidSchema(schema);
+
+  if (!Array.isArray(data)) {
+    throw new Error("[unifiedTable] data must be an array");
+  }
+
+  warnOnDataMismatch(schema, data);
+
+  if (data.length === 0) {
     return `<div class="table-empty">No entries available</div>`;
   }
 
   const headerHtml = schema
-    .map(col => {
-      const thClass = col.sortable ? 'sortable' : '';
-      return `
-        <th
-          class="${thClass}"
-          data-key="${col.key}"
-        >
-          ${col.label}
-          ${col.sortable ? '<span class="sort-indicator"></span>' : ''}
-        </th>
-      `;
-    })
-    .join('');
+    .map(col => `
+      <th
+        class="${col.sortable ? "sortable" : ""}"
+        data-key="${col.key}"
+      >
+        ${col.label}
+        ${col.sortable ? '<span class="sort-indicator"></span>' : ""}
+      </th>
+    `)
+    .join("");
 
   const rowsHtml = data
     .map(entry => {
-      const cells = schema
-        .map(col => {
-          let value = entry[col.key];
+      const cells = schema.map(col => {
+        let value = entry[col.key];
 
-          if (typeof col.formatter === 'function') {
-            try {
-              return col.formatter(value, entry);
-            } catch {
-              return '—';
-            }
+        if (col.formatter) {
+          try {
+            return col.formatter(value, entry);
+          } catch (err) {
+            console.warn(`[unifiedTable] formatter failed for ${col.key}`, err);
+            return "—";
           }
+        }
 
-          if (value === undefined || value === null) return '—';
-          if (Array.isArray(value)) return value.join(', ');
-          if (typeof value === 'object') return '—';
+        if (value === undefined || value === null) return "—";
+        if (Array.isArray(value)) return value.join(", ");
+        if (typeof value === "object") return "—";
 
-          return value.toString();
-        })
-        .map(cell => `<td>${cell}</td>`)
-        .join('');
+        return String(value);
+      });
 
-      return `<tr>${cells}</tr>`;
+      return `<tr>${cells.map(c => `<td>${c}</td>`).join("")}</tr>`;
     })
-    .join('');
+    .join("");
 
   return `
     <table class="unified-table">
@@ -152,81 +133,60 @@ export function renderUnifiedTableHTML(data, schema) {
   `;
 }
 
-/**
- * Attaches schema-aware sorting behavior to a table.
- *
- * @param {HTMLTableElement} table
- * @param {Array<Object>} schema
- */
 export function bindUnifiedTableSorting(table, schema) {
-  if (!table || !Array.isArray(schema)) return;
+  if (!table) return;
 
-  const headers = table.querySelectorAll('th.sortable');
+  const headers = table.querySelectorAll("th.sortable");
+  const tbody = table.querySelector("tbody");
 
-  headers.forEach((th, columnIndex) => {
-    th.addEventListener('click', () => {
-      const tbody = table.querySelector('tbody');
-      const rows = Array.from(tbody.querySelectorAll('tr'));
-
+  headers.forEach(th => {
+    th.addEventListener("click", () => {
       const key = th.dataset.key;
-      const columnSchema = schema.find(col => col.key === key);
-      const ascending = th.dataset.asc !== 'true';
+      const column = schema.find(c => c.key === key);
+      const ascending = th.dataset.order !== "asc";
 
-      // Reset all headers
       headers.forEach(h => {
-        h.dataset.asc = '';
-        h.classList.remove('sorted-asc', 'sorted-desc');
+        h.dataset.order = "";
+        h.classList.remove("sorted-asc", "sorted-desc");
       });
 
-      th.dataset.asc = ascending;
-      th.classList.add(ascending ? 'sorted-asc' : 'sorted-desc');
+      th.dataset.order = ascending ? "asc" : "desc";
+      th.classList.add(ascending ? "sorted-asc" : "sorted-desc");
 
-      rows.sort((rowA, rowB) => {
-        const aEntry = rowA.__entry;
-        const bEntry = rowB.__entry;
+      const rows = Array.from(tbody.querySelectorAll("tr"));
 
-        let aValue = aEntry[columnSchema.key];
-        let bValue = bEntry[columnSchema.key];
+      rows.sort((a, b) => {
+        const av = a.__entry?.[key];
+        const bv = b.__entry?.[key];
 
-        if (typeof columnSchema.sortValue === 'function') {
-          aValue = columnSchema.sortValue(aValue, aEntry);
-          bValue = columnSchema.sortValue(bValue, bEntry);
-        }
+        const aVal = column.sortValue ? column.sortValue(av, a.__entry) : av;
+        const bVal = column.sortValue ? column.sortValue(bv, b.__entry) : bv;
 
-        if (typeof aValue === 'number' && typeof bValue === 'number') {
-          return ascending ? aValue - bValue : bValue - aValue;
+        if (typeof aVal === "number" && typeof bVal === "number") {
+          return ascending ? aVal - bVal : bVal - aVal;
         }
 
         return ascending
-          ? String(aValue).localeCompare(String(bValue))
-          : String(bValue).localeCompare(String(aValue));
+          ? String(aVal).localeCompare(String(bVal))
+          : String(bVal).localeCompare(String(aVal));
       });
 
       rows.forEach(row => tbody.appendChild(row));
     });
   });
 
-  // ---- Apply default sort if defined ----
-  const defaultColumn = schema.find(col => col.defaultSort && col.sortable);
-  
-  if (defaultColumn) {
-    const th = Array.from(headers).find(
-      h => h.dataset.key === defaultColumn.key
-    );
-  
+  const defaultCol = schema.find(c => c.defaultSort && c.sortable);
+  if (defaultCol) {
+    const th = table.querySelector(`th[data-key="${defaultCol.key}"]`);
     if (th) {
-      th.dataset.asc = defaultColumn.defaultSort === 'desc';
+      th.dataset.order = defaultCol.defaultSort;
       th.click();
     }
   }
-};
+}
 
-/**
- * Internal helper: attaches source data to rows
- * Must be called after insertion into DOM
- */
 export function attachRowData(table, data) {
-  const rows = table.querySelectorAll('tbody tr');
+  const rows = table.querySelectorAll("tbody tr");
   rows.forEach((row, i) => {
     row.__entry = data[i];
   });

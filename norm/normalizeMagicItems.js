@@ -1,141 +1,173 @@
 /* ---------------------------------------------------------
-   normalizeMagicItems.js
-   Canonical normalizer for Magic Items (Schema v1.0)
+   norm/normalizeMagicItems.js
+   Version V6.3 – Contract-Compliant Canonical Normalizer
+   - Reporter contract v1.0 compliance
+   - Verbose per-record logging gated by ctx.verbose
+   - Optional/default field tracking
+   - Timing support
 --------------------------------------------------------- */
 
-import crypto from "crypto";
+import { normalizeSourcesArray } from "./helpers/source-normalization.js";
+import {
+  ensureArray,
+  ensureNonEmptyArray,
+  ensureString,
+  ensureBoolean,
+  ensureObject,
+} from "./helpers/enforcement.js";
+import { generateDeterministicId } from "./helpers/id-generation.js";
 
 /* ---------------------------------------------------------
-   HELPERS
+   DOMAIN NAME
 --------------------------------------------------------- */
-
-function generateId(item) {
-  const source =
-    Array.isArray(item.sources) && item.sources.length > 0
-      ? item.sources[0].source
-      : "UNKNOWN";
-
-  const hash = crypto
-    .createHash("md5")
-    .update(`${item.name}-${source}`)
-    .digest("hex")
-    .slice(0, 8);
-
-  return `mi-${source}-${hash}`;
-}
-
-function ensureArray(value, fieldName) {
-  if (value === undefined || value === null) return [];
-  if (!Array.isArray(value)) {
-    throw new Error(`${fieldName} must be an array`);
-  }
-  return value;
-}
-
-function ensureString(value, fieldName, required = false) {
-  if (value === undefined || value === null || value === "") {
-    if (required) {
-      throw new Error(`Missing required field: ${fieldName}`);
-    }
-    return undefined;
-  }
-  return String(value);
-}
-
-function ensureBoolean(value, defaultValue = false) {
-  if (value === undefined || value === null) return defaultValue;
-  return Boolean(value);
-}
+const DOMAIN_NAME = "magic_items";
 
 /* ---------------------------------------------------------
-   NORMALIZER
+   NORMALIZATION PIPELINE
 --------------------------------------------------------- */
+export default function normalizeMagicItems(legacyItems, ctx) {
+  if (!ctx || !ctx.reporter) return [];
 
-export default function normalizeMagicItems(legacyItems) {
-  if (!Array.isArray(legacyItems)) {
-    throw new Error("Magic item dataset must be an array");
-  }
+  const reporter = ctx.reporter;
+  const verbose = ctx.verbose ?? false;
 
-  return legacyItems.map((item, index) => {
-    if (!item || typeof item !== "object") {
-      throw new Error(`Invalid magic item at index ${index}`);
+  // -------------------------
+  // Start normalization
+  // -------------------------
+  const itemsArray = ensureArray(legacyItems, DOMAIN_NAME, ctx, true);
+  reporter.start(`${DOMAIN_NAME}-pipeline`, "Starting normalization", {
+    input: itemsArray.length,
+  });
+
+  const normalized = [];
+  let dropped = 0;
+
+  // -------------------------
+  // Process each item
+  // -------------------------
+  itemsArray.forEach((item, index) => {
+    const itemObj = ensureObject(item, `${DOMAIN_NAME}[${index}]`, ctx, true);
+    const fallbackName = item?.name ?? `<unnamed-${index}>`;
+
+    // -----------------------------------------------------
+    // REQUIRED METADATA
+    // -----------------------------------------------------
+    const name = ensureString(itemObj.name, "name", ctx, true);
+    if (!name) reporter.error(DOMAIN_NAME, `Required field "name" missing`, { id: fallbackName });
+
+    const sourcesRaw = ensureArray(itemObj.sources, "sources", ctx, true);
+    const sources = normalizeSourcesArray(sourcesRaw, `Magic item "${name ?? fallbackName}"`, ctx);
+    if (!sources.length)
+      reporter.warn(DOMAIN_NAME, `Magic item has no valid sources`, { id: name ?? fallbackName });
+
+    const id =
+      ensureString(itemObj.id, "id", ctx) ||
+      generateDeterministicId("mi", name ?? fallbackName, sources);
+
+    // -----------------------------------------------------
+    // REQUIRED FIELDS
+    // -----------------------------------------------------
+    const magic_item_category = ensureString(itemObj.magic_item_category, "magic_item_category", ctx, true);
+    if (!magic_item_category)
+      reporter.error(DOMAIN_NAME, `Required field "magic_item_category" missing`, { id });
+
+    const rarity = ensureString(itemObj.rarity, "rarity", ctx, true);
+    if (!rarity) reporter.error(DOMAIN_NAME, `Required field "rarity" missing`, { id });
+
+    // -----------------------------------------------------
+    // DESCRIPTION HANDLING
+    // -----------------------------------------------------
+    const hasItemDesc = itemObj.item_desc !== undefined;
+    const hasLegacyDesc = itemObj.desc !== undefined;
+    let item_desc;
+
+    if (hasItemDesc && hasLegacyDesc) {
+      reporter.warn(DOMAIN_NAME, `Both "item_desc" and legacy "desc" provided; using "item_desc"`, { id });
+      item_desc = ensureNonEmptyArray(itemObj.item_desc, "item_desc", ctx);
+    } else if (hasItemDesc) {
+      item_desc = ensureNonEmptyArray(itemObj.item_desc, "item_desc", ctx);
+    } else {
+      item_desc = ensureNonEmptyArray(itemObj.desc, "item_desc", ctx);
     }
 
-    /* -----------------------------------------------------
-       REQUIRED METADATA
-    ----------------------------------------------------- */
+    // -----------------------------------------------------
+    // OPTIONAL FIELDS
+    // -----------------------------------------------------
+    const magic_item_type = ensureString(itemObj.magic_item_type ?? itemObj.item_type, "magic_item_type", ctx);
+    const attunement = ensureBoolean(itemObj.attunement, "attunement", ctx, false);
+    const attunement_restrictions = ensureArray(itemObj.attunement_restrictions, "attunement_restrictions", ctx);
+    const properties = ensureArray(itemObj.properties, "properties", ctx);
+    const bonus = ensureString(itemObj.bonus, "bonus", ctx);
+    const last_updated = ensureString(itemObj.last_updated, "last_updated", ctx);
 
-    const name = ensureString(item.name, "name", true);
-
-    const sources = ensureArray(item.sources, "sources");
-    if (sources.length === 0) {
-      throw new Error(`Magic item "${name}" is missing sources[]`);
+    // -------------------------
+    // DROP INVALID RECORDS
+    // -------------------------
+    if (!name || !magic_item_category) {
+      dropped++;
+      return;
     }
 
-    const id = ensureString(item.id, "id") || generateId(item);
-
-    /* -----------------------------------------------------
-       REQUIRED MAGIC ITEM FIELDS
-    ----------------------------------------------------- */
-
-    const magic_item_category = ensureString(
-      item.magic_item_category,
-      "magic_item_category",
-      true
-    );
-
-    const rarity = ensureString(item.rarity, "rarity", true);
-
-    // LEGACY → SCHEMA MAPPING
-    const item_desc = ensureArray(item.item_desc ?? item.desc, "item_desc");
-    if (item_desc.length === 0) {
-      throw new Error(`Magic item "${name}" must have item_desc[]`);
-    }
-
-    /* -----------------------------------------------------
-       OPTIONAL FIELDS (LEGACY-AWARE)
-    ----------------------------------------------------- */
-
-    const magic_item_type = ensureString(
-      item.magic_item_type ?? item.item_type,
-      "magic_item_type"
-    );
-
-    const attunement = ensureBoolean(item.attunement, false);
-
-    const attunement_restrictions = ensureArray(
-      item.attunement_restrictions,
-      "attunement_restrictions"
-    );
-
-    const properties = ensureArray(item.properties, "properties");
-
-    const bonus = ensureString(item.bonus, "bonus");
-
-    const last_updated = ensureString(item.last_updated, "last_updated");
-
-    /* -----------------------------------------------------
-       FINAL CANONICAL OBJECT
-    ----------------------------------------------------- */
-
-    const normalized = {
+    // -------------------------
+    // BUILD FINAL NORMALIZED OBJECT
+    // -------------------------
+    const normalizedItem = {
       id,
       name,
       sources,
       magic_item_category,
       rarity,
-      item_desc
+      item_desc,
     };
 
-    if (magic_item_type) normalized.magic_item_type = magic_item_type;
-    if (attunement) normalized.attunement = attunement;
-    if (attunement_restrictions.length > 0) {
-      normalized.attunement_restrictions = attunement_restrictions;
-    }
-    if (properties.length > 0) normalized.properties = properties;
-    if (bonus) normalized.bonus = bonus;
-    if (last_updated) normalized.last_updated = last_updated;
+    if (magic_item_type) normalizedItem.magic_item_type = magic_item_type;
+    if (attunement) normalizedItem.attunement = attunement;
+    if (attunement_restrictions.length) normalizedItem.attunement_restrictions = attunement_restrictions;
+    if (properties.length) normalizedItem.properties = properties;
+    if (bonus) normalizedItem.bonus = bonus;
+    if (last_updated) normalizedItem.last_updated = last_updated;
 
-    return normalized;
+    normalized.push(normalizedItem);
+
+    // -------------------------
+    // VERBOSE LOGGING (only if verbose=true)
+    // -------------------------
+    if (verbose) {
+      reporter.info(DOMAIN_NAME, `Normalized magic_item`, { name, id });
+      if (!magic_item_type)
+        reporter.warn(DOMAIN_NAME, `Optional field "magic_item_type" skipped`, { id });
+      if (!attunement_restrictions.length)
+        reporter.warn(DOMAIN_NAME, `Optional field "attunement_restrictions" skipped`, { id });
+      if (!properties.length)
+        reporter.warn(DOMAIN_NAME, `Optional field "properties" skipped`, { id });
+      if (!bonus)
+        reporter.warn(DOMAIN_NAME, `Optional field "bonus" skipped`, { id });
+      if (!last_updated)
+        reporter.warn(DOMAIN_NAME, `Optional field "last_updated" skipped`, { id });
+    }
   });
+
+  // -------------------------
+  // COMPLETION LOG
+  // -------------------------
+  reporter.complete(`${DOMAIN_NAME}-pipeline`, "Completed normalization", {
+    input: itemsArray.length,
+    output: normalized.length,
+    dropped,
+  });
+
+  // -------------------------
+  // VERIFIER HOOK (if exists)
+  // -------------------------
+  if (reporter.verifyResult) {
+    reporter.verifyResult(DOMAIN_NAME, {
+      input: itemsArray.length,
+      output: normalized.length,
+      dropped,
+      errors: ctx.errors || 0,
+      warnings: ctx.warnings || 0,
+    });
+  }
+
+  return normalized;
 }

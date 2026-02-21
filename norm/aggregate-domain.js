@@ -1,3 +1,4 @@
+// aggregate-domain.js
 /**
  * Aggregates normalized SRD + custom datasets for a domain.
  * Custom entries override SRD entries by `id`.

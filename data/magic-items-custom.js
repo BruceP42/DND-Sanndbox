@@ -10,7 +10,7 @@ export default [
     ],
     "sources": [
       {
-        "source": "MT Black EoW",
+        "source": "EoW",
         "page": "101"
       }
     ],
@@ -27,7 +27,7 @@ export default [
     ],
     "sources": [
       {
-        "source": "M.T. Black's Emporium of Wonders",
+        "source": "EoW",
         "page": "114"
       }
     ],
@@ -46,7 +46,7 @@ export default [
     ],
     "sources": [
       {
-        "source": "M.T. Black's Emporium of Wonders",
+        "source": "EoW",
         "page": "114"
       }
     ],
@@ -66,7 +66,7 @@ export default [
     ],
     "sources": [
       {
-        "source": "M.T. Black's Emporium of Wonders",
+        "source": "EoW",
         "page": "116"
       }
     ],

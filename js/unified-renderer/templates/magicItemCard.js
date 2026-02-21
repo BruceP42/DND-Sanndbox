@@ -1,37 +1,82 @@
-// magicItemCard.js
-import { renderText, renderField, renderListNatural } from './cardHelpers.js';
+// js/unified-renderer/templates/magicItemCard.js
+// Version V2.0
+
+import {
+  renderText,
+  renderField,
+  renderListNatural
+} from './cardHelpers.js';
+
 import { baseCard } from './baseCard.js';
 
 export function magicItemCard(item) {
-  const fieldsHTML = `
-    <p>
-      ${renderField('Category', item.magic_item_category)}
-      ${item.magic_item_type ? ` | ${renderField('Type', item.magic_item_type)}` : ''}
-      ${item.magic_item_category || item.magic_item_type ? ' | ' : ''} 
-      ${renderField('Rarity', item.rarity)}
-      | ${renderField('Attunement', item.attunement ? 'Required' : 'No')}
-    </p>
+  if (!item) {
+    return baseCard({
+      domain: 'magic-items',
+      title: 'Unknown Magic Item',
+      descriptionHTML: '<p>No item data available.</p>'
+    });
+  }
 
-    ${item.attunement_restrictions?.length
+  /* ---------- Header Fields ---------- */
+
+  const categoryHTML = renderField('Category', item.magic_item_category);
+  const typeHTML = renderField('Type', item.magic_item_type);
+  const rarityHTML = renderField('Rarity', item.rarity);
+
+  const attunementHTML = renderField(
+    'Attunement',
+    item.attunement ? 'Required' : 'No'
+  );
+
+  const headerLineParts = [
+    categoryHTML,
+    typeHTML,
+    rarityHTML,
+    attunementHTML
+  ].filter(Boolean);
+
+  const fieldsHTML = `
+    ${headerLineParts.length
+      ? `<p>${headerLineParts.join(' | ')}</p>`
+      : ''
+    }
+
+    ${Array.isArray(item.attunement_restrictions) && item.attunement_restrictions.length
       ? `<p>${renderField(
           'Requires attunement by a',
           renderListNatural(item.attunement_restrictions)
         )}</p>`
-      : ''}
+      : ''
+    }
 
-    ${item.properties?.length ? `<p>${renderField('Properties', item.properties)}</p>` : ''}
-    ${item.bonus ? `<p>${renderField('Bonus', item.bonus)}</p>` : ''}
+    ${Array.isArray(item.properties) && item.properties.length
+      ? `<p>${renderField('Properties', item.properties)}</p>`
+      : ''
+    }
+
+    ${item.bonus != null
+      ? `<p>${renderField('Bonus', item.bonus)}</p>`
+      : ''
+    }
   `;
 
-  const descriptionHTML = `<p>${renderText(item.item_desc)}</p>`;
+  /* ---------- Description ---------- */
+
+  const descriptionHTML = `
+    <p>${renderText(item.item_desc)}</p>
+  `;
+
+  /* ---------- Card ---------- */
 
   return baseCard({
     domain: 'magic-items',
     id: item.id,
-    title: item.name,
-    iconHTML: '', // No top-right icons for magic items
+    title: item.name ?? 'Unnamed Magic Item',
     fieldsHTML,
-    sources: item.sources,
-    descriptionHTML
+    descriptionHTML,
+    sources: Array.isArray(item.sources) && item.sources.length
+      ? item.sources
+      : undefined
   });
 }

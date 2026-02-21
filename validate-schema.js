@@ -69,19 +69,17 @@ function validateDataset(name, data) {
 
 import loadDataset from "./loadDataset.js";
 
-// Spells
-
-const spells = loadDataset("./data/spells-SRD.js");
+// Spells (canonical)
+const spells = loadDataset("./data/spells.normalized.js");
 const spellsCustom = loadDataset("./data/spells-custom.js");
 
-// Monsters
-const monsters = loadDataset("./data/monsters-SRD.js");
+// Monsters (canonical)
+const monsters = loadDataset("./data/monsters.normalized.js");
 const monstersCustom = loadDataset("./data/monsters-custom.js");
 
-// Magic Items
-const items = loadDataset("./data/magic-items-SRD.js");
+// Magic Items (canonical)
+const items = loadDataset("./data/magic-items.normalized.js");
 const itemsCustom = loadDataset("./data/magic-items-custom.js");
-
 
 // ---------------------------
 // RUN VALIDATION

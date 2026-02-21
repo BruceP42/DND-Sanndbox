@@ -56,16 +56,6 @@ export default [
         "name": "Multiattack",
         "desc": "The goblin makes two Unarmed Strike attacks",
         "attack_bonus": "",
-        "damage": [
-          {
-            "damage_type": {
-              "index": "",
-              "name": "",
-              "url": ""
-            },
-            "damage_dice": ""
-          }
-        ]
       },
       {
         "name": "Unarmed Strike",
@@ -99,11 +89,11 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "PaB:tSO",
+        "source": "pabtso",
         "page": "215"
       }
     ],
-    "id": "mo-PaB-1697"
+    "id": "mo-pabtso-1697"
   },
   {
     "name": "Fungal Zombie",

@@ -1,16 +1,98 @@
-// monsterCard.js
-import {
-  renderStatLine,
-  renderMonsterSection,
-  renderMonsterDivider
-} from './cardHelpers.js';
-
+// js/unified-renderer/templates/monsterCard.js
+// Version V2.0
 import { baseCard } from './baseCard.js';
-import { formatCR, getXPFromCR } from '../../crxp-helpers.js'; // ✅ ES module import
+import { formatCR, getXPFromCR } from '../../crxp-helpers.js';
 
+/* -----------------------------
+   Monster-Specific Helpers
+----------------------------- */
+
+/**
+ * Capitalize first letter
+ */
+const cap = s => s ? s.charAt(0).toUpperCase() + s.slice(1) : '';
+
+/**
+ * Render stats line (STR, DEX, etc.)
+ */
+function renderStatLine(stats) {
+  if (!stats || typeof stats !== 'object') {
+    return '<p class="stat-line">STR -, DEX -, CON -, INT -, WIS -, CHA -</p>';
+  }
+
+  const stat = key => stats[key] ?? '-';
+  return `
+    <p class="stat-line">
+      <strong>STR:</strong> ${stat('str')},
+      <strong>DEX:</strong> ${stat('dex')},
+      <strong>CON:</strong> ${stat('con')},
+      <strong>INT:</strong> ${stat('int')},
+      <strong>WIS:</strong> ${stat('wis')},
+      <strong>CHA:</strong> ${stat('cha')}
+    </p>
+  `;
+}
+
+/**
+ * Render a labeled object as key/value string
+ */
+function renderObjectLine(label, obj) {
+  if (!obj || Object.keys(obj).length === 0) return '';
+  return `<p><strong>${label}:</strong> ${
+    Object.entries(obj).map(([k, v]) => `${cap(k)} +${v}`).join(', ')
+  }</p>`;
+}
+
+/**
+ * Render a labeled array as comma-separated string
+ */
+function renderListLine(label, arr) {
+  if (!Array.isArray(arr) || arr.length === 0) return '';
+  return `<p><strong>${label}:</strong> ${arr.join(', ')}</p>`;
+}
+
+/**
+ * Render monster sections (traits, actions, legendary, etc.)
+ */
+function renderMonsterSection(title, items, options = {}) {
+  if (!Array.isArray(items) || items.length === 0) return '';
+
+  const { className = '', intro = null } = options;
+
+  const itemsHTML = items.map(item => {
+    let descHTML = '';
+
+    if (Array.isArray(item.desc)) {
+      descHTML = item.desc.map(d => `<p>${d}</p>`).join('');
+    } else if (typeof item.desc === 'string') {
+      descHTML = `<p>${item.desc}</p>`;
+    }
+
+    return `
+      <div class="monster-entry">
+        <p><strong class="monster-entry-name">${item.name}.</strong></p>
+        ${descHTML}
+      </div>
+    `;
+  }).join('');
+
+  return `
+    <section class="${className}">
+      <h3>${title}</h3>
+      ${intro ? `<p class="monster-section-intro">${intro}</p>` : ''}
+      ${itemsHTML}
+    </section>
+  `;
+}
+
+function renderMonsterDivider() {
+  return `<div class="monster-divider"></div>`;
+}
+
+/* -----------------------------
+   Monster Card Renderer
+----------------------------- */
 export function monsterCard(monster) {
-  const cap = s => s ? s.charAt(0).toUpperCase() + s.slice(1) : '';
-
   /* ---------- Meta line ---------- */
   const typeLine = [
     monster.size,
@@ -22,50 +104,17 @@ export function monsterCard(monster) {
 
   /* ---------- Speed ---------- */
   const speedHTML = monster.speed
-    ? Object.entries(monster.speed)
-        .map(([k, v]) => `${cap(k)} ${v}`)
-        .join(', ')
+    ? Object.entries(monster.speed).map(([k, v]) => `${cap(k)} ${v}`).join(', ')
     : '—';
 
   /* ---------- Defences ---------- */
-  const acLine = monster.armor_type
-    ? `${monster.ac} (${monster.armor_type})`
-    : monster.ac;
-
+  const acLine = monster.armor_type ? `${monster.ac} (${monster.armor_type})` : monster.ac;
   const hpLine = `${monster.hp} (${monster.hit_dice})`;
 
-  /* ---------- Optional lists ---------- */
-  const renderListLine = (label, arr) =>
-    Array.isArray(arr) && arr.length
-      ? `<p><strong>${label}:</strong> ${arr.join(', ')}</p>`
-      : '';
-
-  const renderObjectLine = (label, obj) =>
-    obj && Object.keys(obj).length
-      ? `<p><strong>${label}:</strong> ${
-          Object.entries(obj).map(([k, v]) => `${cap(k)} +${v}`).join(', ')
-        }</p>`
-      : '';
-
   /* ---------- Sections ---------- */
-  const traitsHTML = renderMonsterSection(
-    'Traits',
-    monster.traits,
-    { className: 'monster-traits' }
-  );
-
-  const actionsHTML = renderMonsterSection(
-    'Actions',
-    monster.actions,
-    { className: 'monster-actions' }
-  );
-
-  const reactionsHTML = renderMonsterSection(
-    'Reactions',
-    monster.reactions,
-    { className: 'monster-reactions' }
-  );
-
+  const traitsHTML = renderMonsterSection('Traits', monster.traits, { className: 'monster-traits' });
+  const actionsHTML = renderMonsterSection('Actions', monster.actions, { className: 'monster-actions' });
+  const reactionsHTML = renderMonsterSection('Reactions', monster.reactions, { className: 'monster-reactions' });
   const legendaryHTML = renderMonsterSection(
     'Legendary Actions',
     monster.legendary_actions,
@@ -76,18 +125,8 @@ export function monsterCard(monster) {
         : null
     }
   );
-
-  const lairHTML = renderMonsterSection(
-    'Lair Actions',
-    monster.lair_actions,
-    { className: 'monster-lair-actions' }
-  );
-
-  const regionalHTML = renderMonsterSection(
-    'Regional Effects',
-    monster.regional_effects,
-    { className: 'monster-regional-effects' }
-  );
+  const lairHTML = renderMonsterSection('Lair Actions', monster.lair_actions, { className: 'monster-lair-actions' });
+  const regionalHTML = renderMonsterSection('Regional Effects', monster.regional_effects, { className: 'monster-regional-effects' });
 
   /* ---------- Challenge / XP ---------- */
   const challengeLine = monster.cr != null
@@ -100,19 +139,18 @@ export function monsterCard(monster) {
     domain: 'monsters',
     id: monster.id,
     title: `${monster.name} (${challengeLine})`,
-  
+
     descriptionHTML: `
       <div class="monster-card">
-  
         <div class="monster-meta">${metaLine}</div>
         ${renderMonsterDivider()}
-  
+
         <div class="monster-defences">
           <p><strong>Armor Class:</strong> ${acLine}</p>
           <p><strong>Hit Points:</strong> ${hpLine}</p>
           <p><strong>Speed:</strong> ${speedHTML}</p>
         </div>
-  
+
         ${renderMonsterDivider()}
         ${renderStatLine(monster.stats)}
         ${renderMonsterDivider()}
@@ -124,7 +162,7 @@ export function monsterCard(monster) {
         ${renderListLine('Condition Immunities', monster.condition_immunities)}
         ${renderObjectLine('Senses', monster.senses)}
         ${renderListLine('Languages', monster.languages)}
-  
+
         ${renderMonsterDivider()}
         ${traitsHTML}
         ${renderMonsterDivider()}
@@ -133,11 +171,9 @@ export function monsterCard(monster) {
         ${legendaryHTML}
         ${lairHTML}
         ${regionalHTML}
-  
       </div>
     `,
-    
-    sources: monster.sources && monster.sources.length ? monster.sources : undefined
-  });
 
+    sources: monster.sources?.length ? monster.sources : undefined
+  });
 }

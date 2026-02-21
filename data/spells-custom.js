@@ -22,10 +22,10 @@ export default [
     ],
     "sources": [
       {
-        "source": "HCS",
+        "source": "hcs",
         "page": null
       }
     ],
-    "id": "sp-HCS-2017"
+    "id": "sp-hcs-2017"
   }
 ];

@@ -1,98 +1,92 @@
-// norm/normalize-spells.js
-// Normalize raw spell datasets into schema-compliant, read-only artifacts
-
-import fs from "fs";
-import path from "path";
-
-import loadDataset from "../loadDataset.js";
-import normalizeSpells from "./normalizeSpells.js";
-import normalizationHeader from "./normalizationHeader.js";
-
 /* ---------------------------------------------------------
-   PATHS
+   norm/normalize-spells.js
+   Version V6.1 – Contract-compliant aggregator
+   normalizeTemplate changed to normalizeWrapper due to recent file name change.
 --------------------------------------------------------- */
-const INPUT_PATH_SRD = path.resolve("./data/spells-SRD-with-PHB.js");
-const INPUT_PATH_CUSTOM = path.resolve("./data/spells-custom.js");
 
+import path from "path";
+import url from "url";
+import { normalizeWrapper } from "./normalizeWrapper.js";
+import normalizeSpells from "./normalizeSpells.js";
+
+const DOMAIN_NAME = "spells";
+
+const INPUT_PATH_SRD = path.resolve("./data/spells-SRD.js");
+const INPUT_PATH_CUSTOM = path.resolve("./data/spells-custom.js");
 const OUTPUT_PATH_SRD = path.resolve("./data/spells-SRD.normalized.js");
 const OUTPUT_PATH_CUSTOM = path.resolve("./data/spells-custom.normalized.js");
 
-/* ---------------------------------------------------------
-   MAIN
---------------------------------------------------------- */
-async function run() {
-  let legacySpellsSRD;
-  let legacySpellsCustom;
-
-  /* -----------------------------------------------------
-     LOAD RAW DATASETS
-  ----------------------------------------------------- */
-  try {
-    legacySpellsSRD = await loadDataset(INPUT_PATH_SRD);
-    console.log(`✓ Loaded SRD spells (${legacySpellsSRD.length})`);
-  } catch (err) {
-    console.error(`✗ Failed to load SRD dataset: ${err.message}`);
-    process.exit(1);
+export default async function normalizeSpellsAggregator(ctx) {
+  if (!ctx || !ctx.reporter) {
+    return [];
   }
 
-  try {
-    legacySpellsCustom = await loadDataset(INPUT_PATH_CUSTOM);
-    console.log(`✓ Loaded Custom spells (${legacySpellsCustom.length})`);
-  } catch (err) {
-    console.error(`✗ Failed to load Custom dataset: ${err.message}`);
-    process.exit(1);
-  }
-
-  /* -----------------------------------------------------
-     NORMALIZE
-  ----------------------------------------------------- */
-  let normalizedSpellsSRD;
-  let normalizedSpellsCustom;
+  const { reporter } = ctx;
 
   try {
-    normalizedSpellsSRD = normalizeSpells(legacySpellsSRD);
+    reporter.info(`[${DOMAIN_NAME}] Starting normalization pipeline...`);
+
+    /* -----------------------------------------------------
+       SRD Dataset
+    ----------------------------------------------------- */
+    await normalizeWrapper(
+      `${DOMAIN_NAME}-SRD`,
+      INPUT_PATH_SRD,
+      OUTPUT_PATH_SRD,
+      data =>
+        normalizeSpells(data, {
+          ...ctx,
+          domain: `${DOMAIN_NAME}-SRD`,
+        })
+    );
+
+    /* -----------------------------------------------------
+       Custom Dataset
+    ----------------------------------------------------- */
+    await normalizeWrapper(
+      `${DOMAIN_NAME}-custom`,
+      INPUT_PATH_CUSTOM,
+      OUTPUT_PATH_CUSTOM,
+      data =>
+        normalizeSpells(data, {
+          ...ctx,
+          domain: `${DOMAIN_NAME}-custom`,
+        })
+    );
+
+    reporter.info(
+      `[${DOMAIN_NAME}] All datasets normalized successfully.`
+    );
+
+    /* -----------------------------------------------------
+       Load Aggregated Output
+    ----------------------------------------------------- */
+    const aggregatedPath = path.resolve("./data/spells.normalized.js");
+
+    const aggregatedModule = await import(
+      url.pathToFileURL(aggregatedPath).href +
+        `?update=${Date.now()}`
+    );
+
+    const aggregated = aggregatedModule?.default;
+
+    if (!Array.isArray(aggregated)) {
+      reporter.error(
+        `[${DOMAIN_NAME}] Aggregated output is not an array.`
+      );
+      return [];
+    }
+
+    reporter.info(
+      `[${DOMAIN_NAME}] Aggregation complete (${aggregated.length} spell(s)).`
+    );
+
+    return aggregated;
+
   } catch (err) {
-    console.error(`✗ Normalization error (SRD): ${err.message}`);
-    process.exit(1);
-  }
-
-  try {
-    normalizedSpellsCustom = normalizeSpells(legacySpellsCustom);
-  } catch (err) {
-    console.error(`✗ Normalization error (Custom): ${err.message}`);
-    process.exit(1);
-  }
-
-  /* -----------------------------------------------------
-     WRITE OUTPUT FILES (READ-ONLY ARTIFACTS)
-  ----------------------------------------------------- */
-  try {
-    const outputSRD =
-      normalizationHeader({
-        generator: "norm/normalize-spells.js",
-        source: "spells-SRD-with-PHB.js"
-      }) +
-      `export default ${JSON.stringify(normalizedSpellsSRD, null, 2)};\n`;
-
-    fs.writeFileSync(OUTPUT_PATH_SRD, outputSRD, "utf8");
-    console.log(`✓ Wrote normalized SRD spells → ${OUTPUT_PATH_SRD}`);
-
-    const outputCustom =
-      normalizationHeader({
-        generator: "norm/normalize-spells.js",
-        source: "spells-custom.js"
-      }) +
-      `export default ${JSON.stringify(normalizedSpellsCustom, null, 2)};\n`;
-
-    fs.writeFileSync(OUTPUT_PATH_CUSTOM, outputCustom, "utf8");
-    console.log(`✓ Wrote normalized Custom spells → ${OUTPUT_PATH_CUSTOM}`);
-  } catch (err) {
-    console.error(`✗ Failed to write output files: ${err.message}`);
-    process.exit(1);
+    reporter.error(
+      `[${DOMAIN_NAME}] ERROR: ${err.message}`
+    );
+    throw err; // Let orchestrator decide fatality
   }
 }
-
-/* ---------------------------------------------------------
-   EXECUTE
---------------------------------------------------------- */
-run();

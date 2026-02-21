@@ -1,3 +1,4 @@
+// js/sort-maps.js
 export const RARITY_ORDER = {
   Common: 1,
   Uncommon: 2,

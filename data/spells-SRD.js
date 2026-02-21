@@ -1,4 +1,6 @@
-var jsonSpells = [
+// RAW DATASET — EDITABLE
+// V2.0 Players Handbook page references added
+export default [
   {
     "name": "Acid Arrow",
     "level": 2,
@@ -22,7 +24,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -51,8 +53,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "211"
       }
     ],
     "id": "sp-SRD-1699"
@@ -81,8 +87,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "211"
       }
     ],
     "id": "sp-SRD-1700"
@@ -111,8 +121,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "211"
       }
     ],
     "id": "sp-SRD-1701"
@@ -140,8 +154,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "211"
       }
     ],
     "id": "sp-SRD-1702"
@@ -171,8 +189,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "212"
       }
     ],
     "id": "sp-SRD-1703"
@@ -202,8 +224,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "212"
       }
     ],
     "id": "sp-SRD-1704"
@@ -230,8 +256,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "212"
       }
     ],
     "id": "sp-SRD-1705"
@@ -260,8 +290,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "212"
       }
     ],
     "id": "sp-SRD-1706"
@@ -290,8 +324,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "213"
       }
     ],
     "id": "sp-SRD-1707"
@@ -318,8 +356,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "213"
       }
     ],
     "id": "sp-SRD-1708"
@@ -348,8 +390,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "213"
       }
     ],
     "id": "sp-SRD-1709"
@@ -378,7 +424,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -408,8 +454,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "214"
       }
     ],
     "id": "sp-SRD-1711"
@@ -437,7 +487,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -466,8 +516,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "215"
       }
     ],
     "id": "sp-SRD-1713"
@@ -496,7 +550,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -525,7 +579,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -556,8 +610,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "215"
       }
     ],
     "id": "sp-SRD-1716"
@@ -585,8 +643,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "215"
       }
     ],
     "id": "sp-SRD-1717"
@@ -615,8 +677,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "216"
       }
     ],
     "id": "sp-SRD-1718"
@@ -645,8 +711,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "216"
       }
     ],
     "id": "sp-SRD-1719"
@@ -678,8 +748,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "217"
       }
     ],
     "id": "sp-SRD-1720"
@@ -708,8 +782,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "217"
       }
     ],
     "id": "sp-SRD-1721"
@@ -736,8 +814,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "217"
       }
     ],
     "id": "sp-SRD-1722"
@@ -766,8 +848,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "218"
       }
     ],
     "id": "sp-SRD-1723"
@@ -795,7 +881,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -823,8 +909,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "218"
       }
     ],
     "id": "sp-SRD-1725"
@@ -853,8 +943,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "219"
       }
     ],
     "id": "sp-SRD-1726"
@@ -884,8 +978,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "219"
       }
     ],
     "id": "sp-SRD-1727"
@@ -896,7 +994,9 @@ var jsonSpells = [
     "school": "Necromancy",
     "casting_time": "1 action",
     "range": "30 feet",
-    "components": ["V"],
+    "components": [
+      "V"
+    ],
     "material": "",
     "duration": "1 minute",
     "concentration": false,
@@ -912,7 +1012,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -941,8 +1041,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "219"
       }
     ],
     "id": "sp-SRD-1729"
@@ -953,7 +1057,9 @@ var jsonSpells = [
     "school": "Illusion",
     "casting_time": "1 action",
     "range": "Self",
-    "components": ["V"],
+    "components": [
+      "V"
+    ],
     "material": "",
     "duration": "Up to 1 minute",
     "concentration": true,
@@ -967,8 +1073,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "219"
       }
     ],
     "id": "sp-SRD-1730"
@@ -979,7 +1089,9 @@ var jsonSpells = [
     "school": "Evocation",
     "casting_time": "1 bonus action",
     "range": "Self",
-    "components": ["V"],
+    "components": [
+      "V"
+    ],
     "material": "",
     "duration": "Up to 1 minute",
     "concentration": true,
@@ -992,7 +1104,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -1021,8 +1133,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "220"
       }
     ],
     "id": "sp-SRD-1732"
@@ -1049,8 +1165,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "220"
       }
     ],
     "id": "sp-SRD-1733"
@@ -1078,8 +1198,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "221"
       }
     ],
     "id": "sp-SRD-1734"
@@ -1108,8 +1232,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "255"
       }
     ],
     "id": "sp-SRD-1735"
@@ -1140,8 +1268,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "221"
       }
     ],
     "id": "sp-SRD-1736"
@@ -1170,8 +1302,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "221"
       }
     ],
     "id": "sp-SRD-1737"
@@ -1201,8 +1337,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "221"
       }
     ],
     "id": "sp-SRD-1738"
@@ -1233,8 +1373,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "222"
       }
     ],
     "id": "sp-SRD-1739"
@@ -1262,8 +1406,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "222"
       }
     ],
     "id": "sp-SRD-1740"
@@ -1291,8 +1439,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "222"
       }
     ],
     "id": "sp-SRD-1741"
@@ -1321,8 +1473,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "222"
       }
     ],
     "id": "sp-SRD-1742"
@@ -1333,7 +1489,9 @@ var jsonSpells = [
     "school": "Enchantment",
     "casting_time": "1 action",
     "range": "60 feet",
-    "components": ["V"],
+    "components": [
+      "V"
+    ],
     "material": "",
     "duration": "1 round",
     "concentration": false,
@@ -1347,8 +1505,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "223"
       }
     ],
     "id": "sp-SRD-1743"
@@ -1376,8 +1538,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "223"
       }
     ],
     "id": "sp-SRD-1744"
@@ -1405,8 +1571,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "224"
       }
     ],
     "id": "sp-SRD-1745"
@@ -1437,8 +1607,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "224"
       }
     ],
     "id": "sp-SRD-1746"
@@ -1465,8 +1639,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "224"
       }
     ],
     "id": "sp-SRD-1747"
@@ -1495,8 +1673,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "224"
       }
     ],
     "id": "sp-SRD-1748"
@@ -1527,8 +1709,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "224"
       }
     ],
     "id": "sp-SRD-1749"
@@ -1556,8 +1742,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "225"
       }
     ],
     "id": "sp-SRD-1750"
@@ -1584,8 +1774,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "225"
       }
     ],
     "id": "sp-SRD-1751"
@@ -1614,8 +1808,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "225"
       }
     ],
     "id": "sp-SRD-1752"
@@ -1643,8 +1841,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "226"
       }
     ],
     "id": "sp-SRD-1753"
@@ -1672,8 +1874,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "226"
       }
     ],
     "id": "sp-SRD-1754"
@@ -1702,8 +1908,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "226"
       }
     ],
     "id": "sp-SRD-1755"
@@ -1714,7 +1924,9 @@ var jsonSpells = [
     "school": "Divination",
     "casting_time": "1 minute",
     "range": "Self",
-    "components": ["V"],
+    "components": [
+      "V"
+    ],
     "material": "",
     "duration": "1 minute",
     "concentration": false,
@@ -1728,8 +1940,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "226"
       }
     ],
     "id": "sp-SRD-1756"
@@ -1757,8 +1973,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "227"
       }
     ],
     "id": "sp-SRD-1757"
@@ -1786,8 +2006,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "227"
       }
     ],
     "id": "sp-SRD-1758"
@@ -1816,8 +2040,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "227"
       }
     ],
     "id": "sp-SRD-1759"
@@ -1847,8 +2075,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "227"
       }
     ],
     "id": "sp-SRD-1760"
@@ -1878,8 +2110,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "228"
       }
     ],
     "id": "sp-SRD-1761"
@@ -1890,7 +2126,9 @@ var jsonSpells = [
     "school": "Abjuration",
     "casting_time": "1 reaction",
     "range": "60 feet",
-    "components": ["S"],
+    "components": [
+      "S"
+    ],
     "material": "",
     "duration": "Instantaneous",
     "concentration": false,
@@ -1905,8 +2143,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "228"
       }
     ],
     "id": "sp-SRD-1762"
@@ -1935,8 +2177,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "229"
       }
     ],
     "id": "sp-SRD-1763"
@@ -1966,8 +2212,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "229"
       }
     ],
     "id": "sp-SRD-1764"
@@ -1996,8 +2246,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "229"
       }
     ],
     "id": "sp-SRD-1765"
@@ -2026,8 +2280,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "229"
       }
     ],
     "id": "sp-SRD-1766"
@@ -2058,8 +2316,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "230"
       }
     ],
     "id": "sp-SRD-1767"
@@ -2089,8 +2351,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "230"
       }
     ],
     "id": "sp-SRD-1768"
@@ -2101,7 +2367,10 @@ var jsonSpells = [
     "school": "Evocation",
     "casting_time": "1 action",
     "range": "60 feet",
-    "components": ["V","M"],
+    "components": [
+      "V",
+      "M"
+    ],
     "material": "Bat fur and a drop of pitch or piece of coal.",
     "duration": "Up to 10 minutes",
     "concentration": true,
@@ -2116,8 +2385,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "230"
       }
     ],
     "id": "sp-SRD-1769"
@@ -2148,8 +2421,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "230"
       }
     ],
     "id": "sp-SRD-1770"
@@ -2180,8 +2457,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "230"
       }
     ],
     "id": "sp-SRD-1771"
@@ -2209,8 +2490,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "230"
       }
     ],
     "id": "sp-SRD-1772"
@@ -2239,8 +2524,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "230"
       }
     ],
     "id": "sp-SRD-1773"
@@ -2251,7 +2540,9 @@ var jsonSpells = [
     "school": "Conjuration",
     "casting_time": "1 action",
     "range": "60 feet",
-    "components": ["S"],
+    "components": [
+      "S"
+    ],
     "material": "",
     "duration": "1 hour",
     "concentration": false,
@@ -2265,7 +2556,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -2294,8 +2585,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "231"
       }
     ],
     "id": "sp-SRD-1775"
@@ -2328,8 +2623,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "231"
       }
     ],
     "id": "sp-SRD-1776"
@@ -2360,8 +2659,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "231"
       }
     ],
     "id": "sp-SRD-1777"
@@ -2391,8 +2694,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "231"
       }
     ],
     "id": "sp-SRD-1778"
@@ -2403,7 +2710,9 @@ var jsonSpells = [
     "school": "Conjuration",
     "casting_time": "1 action",
     "range": "500 feet",
-    "components": ["V"],
+    "components": [
+      "V"
+    ],
     "material": "",
     "duration": "Instantaneous",
     "concentration": false,
@@ -2419,8 +2728,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "233"
       }
     ],
     "id": "sp-SRD-1779"
@@ -2449,8 +2762,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "233"
       }
     ],
     "id": "sp-SRD-1780"
@@ -2479,8 +2796,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "233"
       }
     ],
     "id": "sp-SRD-1781"
@@ -2509,8 +2830,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "233"
       }
     ],
     "id": "sp-SRD-1782"
@@ -2543,8 +2868,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "234"
       }
     ],
     "id": "sp-SRD-1783"
@@ -2572,8 +2901,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "234"
       }
     ],
     "id": "sp-SRD-1784"
@@ -2600,8 +2933,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "234"
       }
     ],
     "id": "sp-SRD-1785"
@@ -2612,7 +2949,9 @@ var jsonSpells = [
     "school": "Evocation",
     "casting_time": "1 bonus action",
     "range": "30 feet",
-    "components": ["V"],
+    "components": [
+      "V"
+    ],
     "material": "",
     "duration": "Instantaneous",
     "concentration": false,
@@ -2625,8 +2964,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "234"
       }
     ],
     "id": "sp-SRD-1786"
@@ -2654,8 +2997,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "234"
       }
     ],
     "id": "sp-SRD-1787"
@@ -2685,8 +3032,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "235"
       }
     ],
     "id": "sp-SRD-1788"
@@ -2715,8 +3066,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "235"
       }
     ],
     "id": "sp-SRD-1789"
@@ -2746,8 +3101,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "236"
       }
     ],
     "id": "sp-SRD-1790"
@@ -2774,8 +3133,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "236"
       }
     ],
     "id": "sp-SRD-1791"
@@ -2805,8 +3168,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "236"
       }
     ],
     "id": "sp-SRD-1792"
@@ -2836,8 +3203,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "237"
       }
     ],
     "id": "sp-SRD-1793"
@@ -2868,8 +3239,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "237"
       }
     ],
     "id": "sp-SRD-1794"
@@ -2898,7 +3273,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -2926,8 +3301,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "238"
       }
     ],
     "id": "sp-SRD-1796"
@@ -2955,8 +3334,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "238"
       }
     ],
     "id": "sp-SRD-1797"
@@ -2987,8 +3370,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "238"
       }
     ],
     "id": "sp-SRD-1798"
@@ -3017,8 +3404,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "238"
       }
     ],
     "id": "sp-SRD-1799"
@@ -3048,8 +3439,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "238"
       }
     ],
     "id": "sp-SRD-1800"
@@ -3076,8 +3471,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "239"
       }
     ],
     "id": "sp-SRD-1801"
@@ -3088,7 +3487,9 @@ var jsonSpells = [
     "school": "Evocation",
     "casting_time": "1 action",
     "range": "60 feet",
-    "components": ["V"],
+    "components": [
+      "V"
+    ],
     "material": "",
     "duration": "Up to 1 minute",
     "concentration": true,
@@ -3101,8 +3502,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "239"
       }
     ],
     "id": "sp-SRD-1802"
@@ -3130,7 +3535,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -3160,7 +3565,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -3192,8 +3597,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "239"
       }
     ],
     "id": "sp-SRD-1805"
@@ -3204,7 +3613,10 @@ var jsonSpells = [
     "school": "Transmutation",
     "casting_time": "1 reaction",
     "range": "60 feet",
-    "components": ["V","M"],
+    "components": [
+      "V",
+      "M"
+    ],
     "material": "A small feather or a piece of down.",
     "duration": "1 minute",
     "concentration": false,
@@ -3219,8 +3631,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "239"
       }
     ],
     "id": "sp-SRD-1806"
@@ -3251,8 +3667,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "239"
       }
     ],
     "id": "sp-SRD-1807"
@@ -3280,8 +3700,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "240"
       }
     ],
     "id": "sp-SRD-1808"
@@ -3308,8 +3732,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "240"
       }
     ],
     "id": "sp-SRD-1809"
@@ -3338,8 +3766,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "241"
       }
     ],
     "id": "sp-SRD-1810"
@@ -3369,8 +3801,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "240"
       }
     ],
     "id": "sp-SRD-1811"
@@ -3399,8 +3835,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "241"
       }
     ],
     "id": "sp-SRD-1812"
@@ -3428,8 +3868,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "242"
       }
     ],
     "id": "sp-SRD-1813"
@@ -3457,8 +3901,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "242"
       }
     ],
     "id": "sp-SRD-1814"
@@ -3487,8 +3935,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "242"
       }
     ],
     "id": "sp-SRD-1815"
@@ -3517,8 +3969,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "241"
       }
     ],
     "id": "sp-SRD-1816"
@@ -3546,8 +4002,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "242"
       }
     ],
     "id": "sp-SRD-1817"
@@ -3575,8 +4035,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "242"
       }
     ],
     "id": "sp-SRD-1818"
@@ -3605,8 +4069,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "242"
       }
     ],
     "id": "sp-SRD-1819"
@@ -3635,8 +4103,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "243"
       }
     ],
     "id": "sp-SRD-1820"
@@ -3664,7 +4136,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -3695,8 +4167,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "243"
       }
     ],
     "id": "sp-SRD-1822"
@@ -3726,8 +4202,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "243"
       }
     ],
     "id": "sp-SRD-1823"
@@ -3755,8 +4235,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "243"
       }
     ],
     "id": "sp-SRD-1824"
@@ -3786,8 +4270,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "243"
       }
     ],
     "id": "sp-SRD-1825"
@@ -3818,8 +4306,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "244"
       }
     ],
     "id": "sp-SRD-1826"
@@ -3850,8 +4342,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "244"
       }
     ],
     "id": "sp-SRD-1827"
@@ -3879,7 +4375,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -3910,8 +4406,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "244"
       }
     ],
     "id": "sp-SRD-1829"
@@ -3941,8 +4441,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "244"
       }
     ],
     "id": "sp-SRD-1830"
@@ -3953,7 +4457,9 @@ var jsonSpells = [
     "school": "Enchantment",
     "casting_time": "1 minute",
     "range": "60 feet",
-    "components": ["V"],
+    "components": [
+      "V"
+    ],
     "material": "",
     "duration": "30 days",
     "concentration": false,
@@ -3970,8 +4476,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "244"
       }
     ],
     "id": "sp-SRD-1831"
@@ -4000,8 +4510,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "245"
       }
     ],
     "id": "sp-SRD-1832"
@@ -4028,8 +4542,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "245"
       }
     ],
     "id": "sp-SRD-1833"
@@ -4040,7 +4558,9 @@ var jsonSpells = [
     "school": "Transmutation",
     "casting_time": "1 action",
     "range": "Self",
-    "components": ["V"],
+    "components": [
+      "V"
+    ],
     "material": "",
     "duration": "1 hour",
     "concentration": false,
@@ -4054,8 +4574,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "245"
       }
     ],
     "id": "sp-SRD-1834"
@@ -4084,8 +4608,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "245"
       }
     ],
     "id": "sp-SRD-1835"
@@ -4115,7 +4643,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -4145,8 +4673,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "246"
       }
     ],
     "id": "sp-SRD-1837"
@@ -4174,8 +4706,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "246"
       }
     ],
     "id": "sp-SRD-1838"
@@ -4204,8 +4740,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "246"
       }
     ],
     "id": "sp-SRD-1839"
@@ -4235,8 +4775,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "246"
       }
     ],
     "id": "sp-SRD-1840"
@@ -4247,7 +4791,9 @@ var jsonSpells = [
     "school": "Conjuration",
     "casting_time": "1 action",
     "range": "30 feet",
-    "components": ["V"],
+    "components": [
+      "V"
+    ],
     "material": "",
     "duration": "8 hours",
     "concentration": false,
@@ -4260,8 +4806,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "246"
       }
     ],
     "id": "sp-SRD-1841"
@@ -4290,8 +4840,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "248"
       }
     ],
     "id": "sp-SRD-1842"
@@ -4319,8 +4873,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "248"
       }
     ],
     "id": "sp-SRD-1843"
@@ -4347,8 +4905,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "248"
       }
     ],
     "id": "sp-SRD-1844"
@@ -4378,8 +4940,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "248"
       }
     ],
     "id": "sp-SRD-1845"
@@ -4407,8 +4973,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "249"
       }
     ],
     "id": "sp-SRD-1846"
@@ -4439,8 +5009,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "249"
       }
     ],
     "id": "sp-SRD-1847"
@@ -4467,8 +5041,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "249"
       }
     ],
     "id": "sp-SRD-1848"
@@ -4497,8 +5075,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "250"
       }
     ],
     "id": "sp-SRD-1849"
@@ -4526,8 +5108,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "250"
       }
     ],
     "id": "sp-SRD-1850"
@@ -4538,7 +5124,9 @@ var jsonSpells = [
     "school": "Evocation",
     "casting_time": "1 bonus action",
     "range": "60 feet",
-    "components": ["V"],
+    "components": [
+      "V"
+    ],
     "material": "",
     "duration": "Instantaneous",
     "concentration": false,
@@ -4553,8 +5141,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "250"
       }
     ],
     "id": "sp-SRD-1851"
@@ -4583,8 +5175,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "250"
       }
     ],
     "id": "sp-SRD-1852"
@@ -4611,8 +5207,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "250"
       }
     ],
     "id": "sp-SRD-1853"
@@ -4641,8 +5241,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "250"
       }
     ],
     "id": "sp-SRD-1854"
@@ -4670,8 +5274,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "250"
       }
     ],
     "id": "sp-SRD-1855"
@@ -4700,7 +5308,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -4732,8 +5340,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "251"
       }
     ],
     "id": "sp-SRD-1857"
@@ -4766,8 +5378,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "251"
       }
     ],
     "id": "sp-SRD-1858"
@@ -4795,8 +5411,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "251"
       }
     ],
     "id": "sp-SRD-1859"
@@ -4807,7 +5427,9 @@ var jsonSpells = [
     "school": "Divination",
     "casting_time": "1 bonus action",
     "range": "90 feet",
-    "components": ["V"],
+    "components": [
+      "V"
+    ],
     "material": "",
     "duration": "Up to 1 hour",
     "concentration": true,
@@ -4820,8 +5442,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "251"
       }
     ],
     "id": "sp-SRD-1860"
@@ -4832,7 +5458,10 @@ var jsonSpells = [
     "school": "Illusion",
     "casting_time": "1 action",
     "range": "120 feet",
-    "components": ["S","M"],
+    "components": [
+      "S",
+      "M"
+    ],
     "material": "A glowing stick of incense or a crystal vial filled with phosphorescent material.",
     "duration": "Up to 1 minute",
     "concentration": true,
@@ -4848,8 +5477,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "252"
       }
     ],
     "id": "sp-SRD-1861"
@@ -4879,8 +5512,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "252"
       }
     ],
     "id": "sp-SRD-1862"
@@ -4909,8 +5546,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "252"
       }
     ],
     "id": "sp-SRD-1863"
@@ -4921,7 +5562,10 @@ var jsonSpells = [
     "school": "Illusion",
     "casting_time": "1 minute",
     "range": "Touch",
-    "components": ["S","M"],
+    "components": [
+      "S",
+      "M"
+    ],
     "material": "A lead-based ink worth at least 10gp, which this spell consumes.",
     "duration": "10 days",
     "concentration": false,
@@ -4936,8 +5580,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "252"
       }
     ],
     "id": "sp-SRD-1864"
@@ -4966,8 +5614,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "252"
       }
     ],
     "id": "sp-SRD-1865"
@@ -4995,8 +5647,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "253"
       }
     ],
     "id": "sp-SRD-1866"
@@ -5023,8 +5679,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "253"
       }
     ],
     "id": "sp-SRD-1867"
@@ -5054,8 +5714,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "254"
       }
     ],
     "id": "sp-SRD-1868"
@@ -5083,7 +5747,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -5115,8 +5779,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "254"
       }
     ],
     "id": "sp-SRD-1870"
@@ -5127,7 +5795,9 @@ var jsonSpells = [
     "school": "Enchantment",
     "casting_time": "1 action",
     "range": "30 feet",
-    "components": ["V"],
+    "components": [
+      "V"
+    ],
     "material": "",
     "duration": "Up to 1 minute",
     "concentration": true,
@@ -5141,7 +5811,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -5173,8 +5843,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "254"
       }
     ],
     "id": "sp-SRD-1872"
@@ -5185,7 +5859,9 @@ var jsonSpells = [
     "school": "Transmutation",
     "casting_time": "1 action",
     "range": "60 feet",
-    "components": ["V"],
+    "components": [
+      "V"
+    ],
     "material": "",
     "duration": "Instantaneous",
     "concentration": false,
@@ -5200,8 +5876,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "254"
       }
     ],
     "id": "sp-SRD-1873"
@@ -5231,8 +5911,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "254"
       }
     ],
     "id": "sp-SRD-1874"
@@ -5263,8 +5947,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "255"
       }
     ],
     "id": "sp-SRD-1875"
@@ -5293,8 +5981,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "255"
       }
     ],
     "id": "sp-SRD-1876"
@@ -5305,7 +5997,10 @@ var jsonSpells = [
     "school": "Evocation",
     "casting_time": "1 action",
     "range": "Touch",
-    "components": ["V","M"],
+    "components": [
+      "V",
+      "M"
+    ],
     "material": "A firefly or phosphorescent moss.",
     "duration": "1 hour",
     "concentration": false,
@@ -5321,8 +6016,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "255"
       }
     ],
     "id": "sp-SRD-1877"
@@ -5351,8 +6050,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "255"
       }
     ],
     "id": "sp-SRD-1878"
@@ -5382,8 +6085,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "256"
       }
     ],
     "id": "sp-SRD-1879"
@@ -5416,8 +6123,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "256"
       }
     ],
     "id": "sp-SRD-1880"
@@ -5450,8 +6161,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "256"
       }
     ],
     "id": "sp-SRD-1881"
@@ -5482,8 +6197,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "256"
       }
     ],
     "id": "sp-SRD-1882"
@@ -5512,8 +6231,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "256"
       }
     ],
     "id": "sp-SRD-1883"
@@ -5543,8 +6266,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "256"
       }
     ],
     "id": "sp-SRD-1884"
@@ -5575,8 +6302,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "256"
       }
     ],
     "id": "sp-SRD-1885"
@@ -5604,8 +6335,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "257"
       }
     ],
     "id": "sp-SRD-1886"
@@ -5633,8 +6368,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "257"
       }
     ],
     "id": "sp-SRD-1887"
@@ -5663,8 +6402,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "257"
       }
     ],
     "id": "sp-SRD-1888"
@@ -5692,8 +6435,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "257"
       }
     ],
     "id": "sp-SRD-1889"
@@ -5722,7 +6469,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -5754,8 +6501,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "258"
       }
     ],
     "id": "sp-SRD-1891"
@@ -5784,8 +6535,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "258"
       }
     ],
     "id": "sp-SRD-1892"
@@ -5812,8 +6567,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "258"
       }
     ],
     "id": "sp-SRD-1893"
@@ -5824,7 +6583,9 @@ var jsonSpells = [
     "school": "Evocation",
     "casting_time": "1 bonus action",
     "range": "60 feet",
-    "components": ["V"],
+    "components": [
+      "V"
+    ],
     "material": "",
     "duration": "Instantaneous",
     "concentration": false,
@@ -5837,8 +6598,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "258"
       }
     ],
     "id": "sp-SRD-1894"
@@ -5849,7 +6614,10 @@ var jsonSpells = [
     "school": "Enchantment",
     "casting_time": "1 action",
     "range": "60 feet",
-    "components": ["V","M"],
+    "components": [
+      "V",
+      "M"
+    ],
     "material": "A snake's tongue and either a bit of honeycomb or a drop of sweet oil.",
     "duration": "24 hours",
     "concentration": false,
@@ -5865,8 +6633,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "258"
       }
     ],
     "id": "sp-SRD-1895"
@@ -5893,7 +6665,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -5921,8 +6693,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "259"
       }
     ],
     "id": "sp-SRD-1897"
@@ -5954,8 +6730,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "259"
       }
     ],
     "id": "sp-SRD-1898"
@@ -5985,8 +6765,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "259"
       }
     ],
     "id": "sp-SRD-1899"
@@ -6014,8 +6798,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "259"
       }
     ],
     "id": "sp-SRD-1900"
@@ -6043,8 +6831,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "259"
       }
     ],
     "id": "sp-SRD-1901"
@@ -6055,7 +6847,10 @@ var jsonSpells = [
     "school": "Illusion",
     "casting_time": "1 action",
     "range": "30 feet",
-    "components": ["S","M"],
+    "components": [
+      "S",
+      "M"
+    ],
     "material": "A bit of fleece.",
     "duration": "1 minute",
     "concentration": false,
@@ -6071,8 +6866,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "260"
       }
     ],
     "id": "sp-SRD-1902"
@@ -6101,8 +6900,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "260"
       }
     ],
     "id": "sp-SRD-1903"
@@ -6131,8 +6934,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "260"
       }
     ],
     "id": "sp-SRD-1904"
@@ -6143,7 +6950,9 @@ var jsonSpells = [
     "school": "Illusion",
     "casting_time": "1 action",
     "range": "Self",
-    "components": ["S"],
+    "components": [
+      "S"
+    ],
     "material": "",
     "duration": "Up to 1 hour",
     "concentration": true,
@@ -6157,8 +6966,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "260"
       }
     ],
     "id": "sp-SRD-1905"
@@ -6169,7 +6982,9 @@ var jsonSpells = [
     "school": "Conjuration",
     "casting_time": "1 bonus action",
     "range": "Self",
-    "components": ["V"],
+    "components": [
+      "V"
+    ],
     "material": "",
     "duration": "Instantaneous",
     "concentration": false,
@@ -6184,8 +6999,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "260"
       }
     ],
     "id": "sp-SRD-1906"
@@ -6213,8 +7032,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "261"
       }
     ],
     "id": "sp-SRD-1907"
@@ -6242,8 +7065,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "261"
       }
     ],
     "id": "sp-SRD-1908"
@@ -6273,7 +7100,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -6304,8 +7131,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "263"
       }
     ],
     "id": "sp-SRD-1910"
@@ -6334,8 +7165,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "264"
       }
     ],
     "id": "sp-SRD-1911"
@@ -6363,8 +7198,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "264"
       }
     ],
     "id": "sp-SRD-1912"
@@ -6391,8 +7230,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "265"
       }
     ],
     "id": "sp-SRD-1913"
@@ -6419,8 +7262,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "265"
       }
     ],
     "id": "sp-SRD-1914"
@@ -6447,8 +7294,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "265"
       }
     ],
     "id": "sp-SRD-1915"
@@ -6479,8 +7330,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "265"
       }
     ],
     "id": "sp-SRD-1916"
@@ -6512,8 +7367,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "266"
       }
     ],
     "id": "sp-SRD-1917"
@@ -6542,8 +7401,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "266"
       }
     ],
     "id": "sp-SRD-1918"
@@ -6573,8 +7436,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "266"
       }
     ],
     "id": "sp-SRD-1919"
@@ -6605,8 +7472,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "266"
       }
     ],
     "id": "sp-SRD-1920"
@@ -6617,7 +7488,9 @@ var jsonSpells = [
     "school": "Enchantment",
     "casting_time": "1 action",
     "range": "60 feet",
-    "components": ["V"],
+    "components": [
+      "V"
+    ],
     "material": "",
     "duration": "Instantaneous",
     "concentration": false,
@@ -6633,8 +7506,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "266"
       }
     ],
     "id": "sp-SRD-1921"
@@ -6645,7 +7522,9 @@ var jsonSpells = [
     "school": "Enchantment",
     "casting_time": "1 action",
     "range": "60 feet",
-    "components": ["V"],
+    "components": [
+      "V"
+    ],
     "material": "",
     "duration": "Instantaneous",
     "concentration": false,
@@ -6661,8 +7540,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "267"
       }
     ],
     "id": "sp-SRD-1922"
@@ -6673,7 +7556,9 @@ var jsonSpells = [
     "school": "Evocation",
     "casting_time": "10 minutes",
     "range": "30 feet",
-    "components": ["V"],
+    "components": [
+      "V"
+    ],
     "material": "",
     "duration": "Instantaneous",
     "concentration": false,
@@ -6686,8 +7571,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "267"
       }
     ],
     "id": "sp-SRD-1923"
@@ -6717,8 +7606,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "267"
       }
     ],
     "id": "sp-SRD-1924"
@@ -6746,8 +7639,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "267"
       }
     ],
     "id": "sp-SRD-1925"
@@ -6774,7 +7671,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -6803,7 +7700,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -6831,8 +7728,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "269"
       }
     ],
     "id": "sp-SRD-1928"
@@ -6861,8 +7762,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "269"
       }
     ],
     "id": "sp-SRD-1929"
@@ -6891,8 +7796,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "270"
       }
     ],
     "id": "sp-SRD-1930"
@@ -6923,8 +7832,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "270"
       }
     ],
     "id": "sp-SRD-1931"
@@ -6955,8 +7868,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "270"
       }
     ],
     "id": "sp-SRD-1932"
@@ -6986,8 +7903,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "270"
       }
     ],
     "id": "sp-SRD-1933"
@@ -7016,8 +7937,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "270"
       }
     ],
     "id": "sp-SRD-1934"
@@ -7047,8 +7972,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "270"
       }
     ],
     "id": "sp-SRD-1935"
@@ -7076,8 +8005,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "271"
       }
     ],
     "id": "sp-SRD-1936"
@@ -7105,8 +8038,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "271"
       }
     ],
     "id": "sp-SRD-1937"
@@ -7136,8 +8073,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "271"
       }
     ],
     "id": "sp-SRD-1938"
@@ -7165,8 +8106,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "271"
       }
     ],
     "id": "sp-SRD-1939"
@@ -7196,8 +8141,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "271"
       }
     ],
     "id": "sp-SRD-1940"
@@ -7225,7 +8174,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -7255,8 +8204,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "272"
       }
     ],
     "id": "sp-SRD-1942"
@@ -7285,8 +8238,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "272"
       }
     ],
     "id": "sp-SRD-1943"
@@ -7316,8 +8273,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "272"
       }
     ],
     "id": "sp-SRD-1944"
@@ -7346,8 +8307,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "272"
       }
     ],
     "id": "sp-SRD-1945"
@@ -7375,8 +8340,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "272"
       }
     ],
     "id": "sp-SRD-1946"
@@ -7403,8 +8372,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "272"
       }
     ],
     "id": "sp-SRD-1947"
@@ -7432,8 +8405,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "272"
       }
     ],
     "id": "sp-SRD-1948"
@@ -7461,8 +8438,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "273"
       }
     ],
     "id": "sp-SRD-1949"
@@ -7494,8 +8475,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "273"
       }
     ],
     "id": "sp-SRD-1950"
@@ -7523,7 +8508,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -7554,7 +8539,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -7584,7 +8569,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -7615,8 +8600,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "274"
       }
     ],
     "id": "sp-SRD-1954"
@@ -7644,8 +8633,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "274"
       }
     ],
     "id": "sp-SRD-1955"
@@ -7674,8 +8667,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "274"
       }
     ],
     "id": "sp-SRD-1956"
@@ -7706,8 +8703,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "275"
       }
     ],
     "id": "sp-SRD-1957"
@@ -7735,8 +8736,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "275"
       }
     ],
     "id": "sp-SRD-1958"
@@ -7765,8 +8770,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "275"
       }
     ],
     "id": "sp-SRD-1959"
@@ -7794,8 +8803,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "275"
       }
     ],
     "id": "sp-SRD-1960"
@@ -7823,7 +8836,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -7853,7 +8866,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -7884,8 +8897,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "276"
       }
     ],
     "id": "sp-SRD-1963"
@@ -7913,8 +8930,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "276"
       }
     ],
     "id": "sp-SRD-1964"
@@ -7944,8 +8965,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "276"
       }
     ],
     "id": "sp-SRD-1965"
@@ -7975,8 +9000,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "276"
       }
     ],
     "id": "sp-SRD-1966"
@@ -8005,8 +9034,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "277"
       }
     ],
     "id": "sp-SRD-1967"
@@ -8033,8 +9066,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "277"
       }
     ],
     "id": "sp-SRD-1968"
@@ -8063,8 +9100,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "277"
       }
     ],
     "id": "sp-SRD-1969"
@@ -8093,8 +9134,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "277"
       }
     ],
     "id": "sp-SRD-1970"
@@ -8123,8 +9168,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "277"
       }
     ],
     "id": "sp-SRD-1971"
@@ -8154,8 +9203,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "277"
       }
     ],
     "id": "sp-SRD-1972"
@@ -8184,8 +9237,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "277"
       }
     ],
     "id": "sp-SRD-1973"
@@ -8213,8 +9270,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "278"
       }
     ],
     "id": "sp-SRD-1974"
@@ -8241,8 +9302,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "278"
       }
     ],
     "id": "sp-SRD-1975"
@@ -8272,8 +9337,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "278"
       }
     ],
     "id": "sp-SRD-1976"
@@ -8303,8 +9372,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "278"
       }
     ],
     "id": "sp-SRD-1977"
@@ -8335,8 +9408,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "278"
       }
     ],
     "id": "sp-SRD-1978"
@@ -8363,8 +9440,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "279"
       }
     ],
     "id": "sp-SRD-1979"
@@ -8375,7 +9456,10 @@ var jsonSpells = [
     "school": "Enchantment",
     "casting_time": "1 action",
     "range": "30 feet",
-    "components": ["V","M"],
+    "components": [
+      "V",
+      "M"
+    ],
     "material": "A snake's tongue and either a bit of honeycomb or a drop of sweet oil.",
     "duration": "Up to 8 hours",
     "concentration": true,
@@ -8391,8 +9475,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "279"
       }
     ],
     "id": "sp-SRD-1980"
@@ -8422,8 +9510,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "279"
       }
     ],
     "id": "sp-SRD-1981"
@@ -8453,8 +9545,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "279"
       }
     ],
     "id": "sp-SRD-1982"
@@ -8484,8 +9580,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "280"
       }
     ],
     "id": "sp-SRD-1983"
@@ -8513,7 +9613,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -8542,7 +9642,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -8554,7 +9654,9 @@ var jsonSpells = [
     "school": "Conjuration",
     "casting_time": "1 action",
     "range": "10 feet",
-    "components": ["V"],
+    "components": [
+      "V"
+    ],
     "material": "",
     "duration": "Instantaneous",
     "concentration": false,
@@ -8569,8 +9671,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "281"
       }
     ],
     "id": "sp-SRD-1986"
@@ -8581,7 +9687,10 @@ var jsonSpells = [
     "school": "Conjuration",
     "casting_time": "1 minute",
     "range": "10 feet",
-    "components": ["V","M"],
+    "components": [
+      "V",
+      "M"
+    ],
     "material": "Rare chalks and inks infused with precious gems with 50 gp, which the spell consumes.",
     "duration": "1 round",
     "concentration": false,
@@ -8596,8 +9705,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "282"
       }
     ],
     "id": "sp-SRD-1987"
@@ -8608,7 +9721,9 @@ var jsonSpells = [
     "school": "Transmutation",
     "casting_time": "1 action",
     "range": "30 feet",
-    "components": ["V"],
+    "components": [
+      "V"
+    ],
     "material": "",
     "duration": "1 minute",
     "concentration": false,
@@ -8621,8 +9736,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "282"
       }
     ],
     "id": "sp-SRD-1988"
@@ -8652,8 +9771,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "282"
       }
     ],
     "id": "sp-SRD-1989"
@@ -8664,7 +9787,9 @@ var jsonSpells = [
     "school": "Transmutation",
     "casting_time": "1 action",
     "range": "Self",
-    "components": ["V"],
+    "components": [
+      "V"
+    ],
     "material": "",
     "duration": "Instantaneous",
     "concentration": false,
@@ -8678,8 +9803,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "283"
       }
     ],
     "id": "sp-SRD-1990"
@@ -8708,7 +9837,7 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -8720,7 +9849,10 @@ var jsonSpells = [
     "school": "Divination",
     "casting_time": "1 action",
     "range": "Touch",
-    "components": ["V","M"],
+    "components": [
+      "V",
+      "M"
+    ],
     "material": "A small clay model of a ziggurat.",
     "duration": "1 hour",
     "concentration": false,
@@ -8737,8 +9869,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "283"
       }
     ],
     "id": "sp-SRD-1992"
@@ -8765,8 +9901,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "283"
       }
     ],
     "id": "sp-SRD-1993"
@@ -8794,8 +9934,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "283"
       }
     ],
     "id": "sp-SRD-1994"
@@ -8825,8 +9969,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "283"
       }
     ],
     "id": "sp-SRD-1995"
@@ -8855,8 +10003,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "284"
       }
     ],
     "id": "sp-SRD-1996"
@@ -8888,8 +10040,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "284"
       }
     ],
     "id": "sp-SRD-1997"
@@ -8900,7 +10056,9 @@ var jsonSpells = [
     "school": "Divination",
     "casting_time": "1 action",
     "range": "30 feet",
-    "components": ["S"],
+    "components": [
+      "S"
+    ],
     "material": "",
     "duration": "Up to 1 round",
     "concentration": true,
@@ -8916,8 +10074,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "284"
       }
     ],
     "id": "sp-SRD-1998"
@@ -8947,8 +10109,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "284"
       }
     ],
     "id": "sp-SRD-1999"
@@ -8976,8 +10142,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "285"
       }
     ],
     "id": "sp-SRD-2000"
@@ -8988,7 +10158,9 @@ var jsonSpells = [
     "school": "Enchantment",
     "casting_time": "1 action",
     "range": "60 feet",
-    "components": ["V"],
+    "components": [
+      "V"
+    ],
     "material": "",
     "duration": "Instantaneous",
     "concentration": false,
@@ -9001,8 +10173,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "285"
       }
     ],
     "id": "sp-SRD-2001"
@@ -9032,8 +10208,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "285"
       }
     ],
     "id": "sp-SRD-2002"
@@ -9061,8 +10241,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "285"
       }
     ],
     "id": "sp-SRD-2003"
@@ -9090,8 +10274,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "285"
       }
     ],
     "id": "sp-SRD-2004"
@@ -9121,8 +10309,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "287"
       }
     ],
     "id": "sp-SRD-2005"
@@ -9150,8 +10342,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "287"
       }
     ],
     "id": "sp-SRD-2006"
@@ -9179,8 +10375,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "287"
       }
     ],
     "id": "sp-SRD-2007"
@@ -9211,8 +10411,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "287"
       }
     ],
     "id": "sp-SRD-2008"
@@ -9243,8 +10447,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "287"
       }
     ],
     "id": "sp-SRD-2009"
@@ -9273,8 +10481,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "287"
       }
     ],
     "id": "sp-SRD-2010"
@@ -9301,8 +10513,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "288"
       }
     ],
     "id": "sp-SRD-2011"
@@ -9330,8 +10546,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "288"
       }
     ],
     "id": "sp-SRD-2012"
@@ -9360,8 +10580,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "288"
       }
     ],
     "id": "sp-SRD-2013"
@@ -9372,7 +10596,9 @@ var jsonSpells = [
     "school": "Conjuration",
     "casting_time": "1 action",
     "range": "Self",
-    "components": ["V"],
+    "components": [
+      "V"
+    ],
     "material": "",
     "duration": "Instantaneous",
     "concentration": false,
@@ -9386,8 +10612,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "288"
       }
     ],
     "id": "sp-SRD-2014"
@@ -9398,7 +10628,9 @@ var jsonSpells = [
     "school": "Conjuration",
     "casting_time": "1 action",
     "range": "5 feet",
-    "components": ["V"],
+    "components": [
+      "V"
+    ],
     "material": "",
     "duration": "Instantaneous",
     "concentration": false,
@@ -9411,8 +10643,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "289"
       }
     ],
     "id": "sp-SRD-2015"
@@ -9441,8 +10677,12 @@ var jsonSpells = [
     ],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
+      },
+      {
+        "source": "Player’s Handbook 2014",
+        "page": "289"
       }
     ],
     "id": "sp-SRD-2016"

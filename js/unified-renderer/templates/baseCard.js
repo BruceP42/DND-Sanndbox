@@ -1,17 +1,8 @@
-import { renderText, renderSources } from './cardHelpers.js';
+// js/unified-renderer/templates/baseCard.js
+// Version 2.0
 
-/**
- * Base card template.
- *
- * @param {Object} options
- * @param {string} options.domain - The domain of the card ('spells', 'magic-items', etc.)
- * @param {string} options.id - The unique ID of the card
- * @param {string} options.title - The main title of the card
- * @param {string} options.iconHTML - Optional HTML for icons in the top-right corner
- * @param {string} options.fieldsHTML - Optional HTML for main card fields
- * @param {Array|undefined} options.sources - Array of source objects for footer
- * @param {string} options.descriptionHTML - HTML content for the description block
- */
+import { renderSources } from './cardHelpers.js';
+
 export function baseCard({
   domain,
   id,
@@ -27,7 +18,7 @@ export function baseCard({
       <h2>${title ?? 'Unknown'}</h2>
       ${fieldsHTML ? `<div class="card-fields">${fieldsHTML}</div>` : ''}
       <div class="description">
-        ${descriptionHTML ? descriptionHTML : '<p>No description available.</p>'}
+        ${descriptionHTML || '<p>No description available.</p>'}
       </div>
       <div class="card-footer" data-footer-version="1.0">
         <div class="card-footer-left">

@@ -1,3 +1,4 @@
+// unified-loader V1.0 
 // Initial version of unified-loader that proved the abilty to determine the level of the subdirectory from which the script is called V1.0
 (() => {
   "use strict";

@@ -163,7 +163,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -281,7 +281,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -495,7 +495,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -705,7 +705,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -933,7 +933,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -1165,7 +1165,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -1393,7 +1393,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -1625,7 +1625,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -1841,7 +1841,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -2051,7 +2051,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -2278,7 +2278,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -2493,7 +2493,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -2598,7 +2598,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -2812,7 +2812,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -3022,7 +3022,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -3254,7 +3254,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -3490,7 +3490,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -3722,7 +3722,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -3958,7 +3958,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -4174,7 +4174,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -4384,7 +4384,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -4615,7 +4615,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -4830,7 +4830,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -5094,7 +5094,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -5188,7 +5188,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -5287,7 +5287,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -5375,7 +5375,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -5622,7 +5622,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -5760,7 +5760,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -5831,7 +5831,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -5903,7 +5903,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -5963,7 +5963,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -6071,7 +6071,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -6137,7 +6137,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -6204,7 +6204,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -6375,7 +6375,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -6452,7 +6452,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -6571,7 +6571,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -6732,7 +6732,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -6815,7 +6815,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -6886,7 +6886,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -7002,7 +7002,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -7150,7 +7150,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -7217,7 +7217,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -7315,7 +7315,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -7424,7 +7424,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -7533,7 +7533,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -7609,7 +7609,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -7679,7 +7679,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -7783,7 +7783,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -7869,7 +7869,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -7990,7 +7990,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -8112,7 +8112,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -8239,7 +8239,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -8337,7 +8337,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -8424,7 +8424,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -8496,7 +8496,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -8556,7 +8556,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -8622,7 +8622,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -8766,7 +8766,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -8883,7 +8883,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -9088,7 +9088,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -9215,7 +9215,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -9332,7 +9332,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -9465,7 +9465,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -9654,7 +9654,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -9716,7 +9716,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -9778,7 +9778,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -9855,7 +9855,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -9977,7 +9977,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -10205,7 +10205,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -10272,7 +10272,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -10338,7 +10338,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -10483,7 +10483,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -10550,7 +10550,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -10629,7 +10629,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -10707,7 +10707,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -10848,7 +10848,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -10908,7 +10908,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -11063,7 +11063,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -11132,7 +11132,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -11382,7 +11382,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -11476,7 +11476,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -11536,7 +11536,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -11713,7 +11713,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -11833,7 +11833,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -12085,7 +12085,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -12217,7 +12217,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -12382,7 +12382,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -12542,7 +12542,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -12653,7 +12653,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -12782,7 +12782,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -12848,7 +12848,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -12946,7 +12946,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -13166,7 +13166,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -13246,7 +13246,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -13326,7 +13326,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -13524,7 +13524,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -13649,7 +13649,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -13753,7 +13753,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -13865,7 +13865,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -13956,7 +13956,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -14067,7 +14067,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -14143,7 +14143,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -14226,7 +14226,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -14281,7 +14281,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -14372,7 +14372,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -14481,7 +14481,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -14581,7 +14581,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -14685,7 +14685,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -14814,7 +14814,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -14898,7 +14898,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -14986,7 +14986,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -15085,7 +15085,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -15156,7 +15156,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -15232,7 +15232,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -15294,7 +15294,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -15371,7 +15371,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -15438,7 +15438,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -15536,7 +15536,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -15636,7 +15636,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -15718,7 +15718,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -15784,7 +15784,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -15859,7 +15859,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -15928,7 +15928,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -15993,7 +15993,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -16055,7 +16055,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -16141,7 +16141,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -16214,7 +16214,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -16276,7 +16276,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -16346,7 +16346,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -16416,7 +16416,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -16509,7 +16509,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -16579,7 +16579,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -16649,7 +16649,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -16735,7 +16735,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -16818,7 +16818,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -16922,7 +16922,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -16984,7 +16984,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -17050,7 +17050,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -17126,7 +17126,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -17243,7 +17243,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -17452,7 +17452,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -17630,7 +17630,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -17749,7 +17749,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -17818,7 +17818,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -17901,7 +17901,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -18028,7 +18028,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -18129,7 +18129,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -18223,7 +18223,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -18334,7 +18334,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -18456,7 +18456,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -18557,7 +18557,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -18656,7 +18656,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -18742,7 +18742,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -18825,7 +18825,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -19006,7 +19006,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -19214,7 +19214,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -19376,7 +19376,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -19475,7 +19475,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -19541,7 +19541,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -19651,7 +19651,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -19773,7 +19773,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -19862,7 +19862,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -19960,7 +19960,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -20064,7 +20064,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -20138,7 +20138,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -20320,7 +20320,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -20390,7 +20390,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -20481,7 +20481,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -20546,7 +20546,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -20706,7 +20706,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -20868,7 +20868,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -20957,7 +20957,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -21056,7 +21056,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -21234,7 +21234,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -21303,7 +21303,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -21377,7 +21377,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -21487,7 +21487,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -21574,7 +21574,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -21793,7 +21793,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -22005,7 +22005,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -22086,7 +22086,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -22387,7 +22387,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -22488,7 +22488,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -22550,7 +22550,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -22779,7 +22779,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -22951,7 +22951,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -23113,7 +23113,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -23208,7 +23208,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -23288,7 +23288,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -23422,7 +23422,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -23548,7 +23548,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -23613,7 +23613,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -23773,7 +23773,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -23862,7 +23862,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -24026,7 +24026,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -24131,7 +24131,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -24222,7 +24222,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -24312,7 +24312,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -24381,7 +24381,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -24495,7 +24495,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -24761,7 +24761,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -24898,7 +24898,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -25055,7 +25055,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -25141,7 +25141,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -25208,7 +25208,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -25304,7 +25304,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -25391,7 +25391,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -25469,7 +25469,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -25541,7 +25541,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -25748,7 +25748,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -25831,7 +25831,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -25952,7 +25952,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -26023,7 +26023,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -26121,7 +26121,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -26215,7 +26215,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -26278,7 +26278,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -26353,7 +26353,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -26571,7 +26571,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -26781,7 +26781,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -26847,7 +26847,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -26909,7 +26909,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -27007,7 +27007,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -27067,7 +27067,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -27211,7 +27211,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -27304,7 +27304,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -27404,7 +27404,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -27506,7 +27506,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -27576,7 +27576,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -27792,7 +27792,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -27858,7 +27858,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -27924,7 +27924,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -28028,7 +28028,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -28098,7 +28098,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -28191,7 +28191,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -28256,7 +28256,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -28316,7 +28316,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -28414,7 +28414,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -28520,7 +28520,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -28595,7 +28595,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -28669,7 +28669,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -28762,7 +28762,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -28938,7 +28938,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -29095,7 +29095,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -29192,7 +29192,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -29253,7 +29253,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -29361,7 +29361,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -29451,7 +29451,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -29500,7 +29500,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -29595,7 +29595,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -29692,7 +29692,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -29794,7 +29794,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -29853,7 +29853,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -29974,7 +29974,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -30059,7 +30059,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -30331,7 +30331,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -30425,7 +30425,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -30500,7 +30500,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -30665,7 +30665,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -30760,7 +30760,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -30858,7 +30858,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -31014,7 +31014,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -31076,7 +31076,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -31176,7 +31176,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -31293,7 +31293,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -31489,7 +31489,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -31599,7 +31599,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -31687,7 +31687,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -31768,7 +31768,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -31848,7 +31848,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -31928,7 +31928,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -32008,7 +32008,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -32096,7 +32096,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -32179,7 +32179,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -32258,7 +32258,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -32349,7 +32349,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -32429,7 +32429,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -32680,7 +32680,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -32774,7 +32774,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -32868,7 +32868,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -32979,7 +32979,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -33067,7 +33067,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -33147,7 +33147,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -33251,7 +33251,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -33343,7 +33343,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -33552,7 +33552,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -33744,7 +33744,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -33885,7 +33885,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -33980,7 +33980,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -34119,7 +34119,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -34249,7 +34249,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -34330,7 +34330,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -34475,7 +34475,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -34545,7 +34545,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -34610,7 +34610,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -34678,7 +34678,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -34805,7 +34805,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -34870,7 +34870,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -34969,7 +34969,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -35054,7 +35054,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -35201,7 +35201,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -35283,7 +35283,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -35375,7 +35375,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -35511,7 +35511,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -35642,7 +35642,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -35822,7 +35822,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -35894,7 +35894,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -36009,7 +36009,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -36173,7 +36173,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -36273,7 +36273,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -36379,7 +36379,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -36484,7 +36484,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -36555,7 +36555,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -36660,7 +36660,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -36830,7 +36830,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -36943,7 +36943,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -37048,7 +37048,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -37117,7 +37117,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -37185,7 +37185,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -37282,7 +37282,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -37439,7 +37439,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -37551,7 +37551,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -37692,7 +37692,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -37828,7 +37828,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -37982,7 +37982,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -38141,7 +38141,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -38295,7 +38295,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -38454,7 +38454,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -38597,7 +38597,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -38733,7 +38733,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -38886,7 +38886,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -39028,7 +39028,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],
@@ -39100,7 +39100,7 @@ export default [
     "regional_effects": [],
     "sources": [
       {
-        "source": "SRD",
+        "source": "System Reference Document 2014",
         "page": null
       }
     ],

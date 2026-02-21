@@ -1,82 +1,92 @@
-import fs from "fs";
-import path from "path";
-import normalizeMagicItems from "./normalizeMagicItems.js";    // default export: normalization function
-import loadDataset from "../loadDataset.js";                   // default export: dataset loader
-import normalizationHeader from "./normalizationHeader.js";    //standard header added to normalized files.
-
-
 /* ---------------------------------------------------------
-   PATHS
+   norm/normalize-magic-items.js
+   Version V6.1 – Contract-compliant aggregator
+   normalizeTemplate changed to normalizeWrapper due to recent file name change.
 --------------------------------------------------------- */
+
+import path from "path";
+import url from "url";
+import { normalizeWrapper } from "./normalizeWrapper.js";
+import normalizeMagicItems from "./normalizeMagicItems.js";
+
+const DOMAIN_NAME = "magic-items";
+
 const INPUT_PATH_SRD = path.resolve("./data/magic-items-SRD.js");
 const INPUT_PATH_CUSTOM = path.resolve("./data/magic-items-custom.js");
-
-// Updated output paths to match the SRD vs Custom convention
 const OUTPUT_PATH_SRD = path.resolve("./data/magic-items-SRD.normalized.js");
 const OUTPUT_PATH_CUSTOM = path.resolve("./data/magic-items-custom.normalized.js");
 
-/* ---------------------------------------------------------
-   LOAD LEGACY DATA
---------------------------------------------------------- */
-let legacyMagicItemsSRD, legacyMagicItemsCustom;
+export default async function normalizeMagicItemsAggregator(ctx) {
+  if (!ctx || !ctx.reporter) {
+    return [];
+  }
 
-try {
-  legacyMagicItemsSRD = loadDataset(INPUT_PATH_SRD);
-} catch (err) {
-  console.error(`Failed to load SRD dataset: ${err.message}`);
-  process.exit(1);
-}
+  const { reporter } = ctx;
 
-try {
-  legacyMagicItemsCustom = loadDataset(INPUT_PATH_CUSTOM);
-} catch (err) {
-  console.error(`Failed to load Custom dataset: ${err.message}`);
-  process.exit(1);
-}
+  try {
+    reporter.info(`[${DOMAIN_NAME}] Starting normalization pipeline...`);
 
-/* ---------------------------------------------------------
-   NORMALIZE
---------------------------------------------------------- */
-let normalizedMagicItemsSRD, normalizedMagicItemsCustom;
+    /* -----------------------------------------------------
+       SRD Dataset
+    ----------------------------------------------------- */
+    await normalizeWrapper(
+      `${DOMAIN_NAME}-SRD`,
+      INPUT_PATH_SRD,
+      OUTPUT_PATH_SRD,
+      data =>
+        normalizeMagicItems(data, {
+          ...ctx,
+          domain: `${DOMAIN_NAME}-SRD`,
+        })
+    );
 
-try {
-  normalizedMagicItemsSRD = normalizeMagicItems(legacyMagicItemsSRD);
-} catch (err) {
-  console.error(`Normalization error (SRD): ${err.message}`);
-  process.exit(1);
-}
+    /* -----------------------------------------------------
+       Custom Dataset
+    ----------------------------------------------------- */
+    await normalizeWrapper(
+      `${DOMAIN_NAME}-custom`,
+      INPUT_PATH_CUSTOM,
+      OUTPUT_PATH_CUSTOM,
+      data =>
+        normalizeMagicItems(data, {
+          ...ctx,
+          domain: `${DOMAIN_NAME}-custom`,
+        })
+    );
 
-try {
-  normalizedMagicItemsCustom = normalizeMagicItems(legacyMagicItemsCustom);
-} catch (err) {
-  console.error(`Normalization error (Custom): ${err.message}`);
-  process.exit(1);
-}
+    reporter.info(
+      `[${DOMAIN_NAME}] All datasets normalized successfully.`
+    );
 
-/* ---------------------------------------------------------
-   WRITE OUTPUT (NON-DESTRUCTIVE)
---------------------------------------------------------- */
-try {
-  const outputSRD =
-    normalizationHeader({
-      generator: "norm/normalize-magic-items.js",
-      source: "magic-items-SRD.js"
-    }) +
-    `export default ${JSON.stringify(normalizedMagicItemsSRD, null, 2)};\n`;
-  
-  fs.writeFileSync(OUTPUT_PATH_SRD, outputSRD, "utf8");
-  console.log(`✓ Magic Items SRD normalized → ${OUTPUT_PATH_SRD}`);
+    /* -----------------------------------------------------
+       Load Aggregated Output
+    ----------------------------------------------------- */
+    const aggregatedPath = path.resolve("./data/magic-items.normalized.js");
 
-  const outputCustom =
-    normalizationHeader({
-      generator: "norm/normalize-magic-items.js",
-      source: "magic-items-custom.js"
-    }) +
-    `export default ${JSON.stringify(normalizedMagicItemsCustom, null, 2)};\n`;
-  
-  fs.writeFileSync(OUTPUT_PATH_CUSTOM, outputCustom, "utf8");
-  console.log(`✓ Magic Items Custom normalized → ${OUTPUT_PATH_CUSTOM}`);
-} catch (err) {
-  console.error(`Failed to write output files: ${err.message}`);
-  process.exit(1);
+    const aggregatedModule = await import(
+      url.pathToFileURL(aggregatedPath).href +
+        `?update=${Date.now()}`
+    );
+
+    const aggregated = aggregatedModule?.default;
+
+    if (!Array.isArray(aggregated)) {
+      reporter.error(
+        `[${DOMAIN_NAME}] Aggregated output is not an array.`
+      );
+      return [];
+    }
+
+    reporter.info(
+      `[${DOMAIN_NAME}] Aggregation complete (${aggregated.length} magic item(s)).`
+    );
+
+    return aggregated;
+
+  } catch (err) {
+    reporter.error(
+      `[${DOMAIN_NAME}] ERROR: ${err.message}`
+    );
+    throw err; // Orchestrator decides fatality
+  }
 }

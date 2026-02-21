@@ -1,14 +1,56 @@
+// js/unified-renderer/templates/index.js
+// Version 2.0
+
 /**
  * Unified Renderer — Template Registry
  * -----------------------------------
- * Internal aggregation module for card templates.
+ * Authoritative registry for domain-specific card templates.
  *
  * Responsibilities:
- * - Re-exports domain-specific card templates
- * - Used by ../index.js only
+ * - Explicitly register each supported domain
+ * - Provide stable exports for renderer dispatch
  *
- * Do NOT import rendering logic here.
+ * Constraints:
+ * - No rendering logic
+ * - No helper logic
+ * - No side effects
+ *
+ * This file is the ONLY place that defines:
+ *   domain → card renderer mapping
  */
-export { spellCard } from './spellCard.js';
-export { monsterCard } from './monsterCard.js';
-export { magicItemCard } from './magicItemCard.js';
+
+import { spellCard } from './spellCard.js';
+import { monsterCard } from './monsterCard.js';
+import { magicItemCard } from './magicItemCard.js';
+
+/**
+ * Individual exports (explicit, stable)
+ */
+export {
+  spellCard,
+  monsterCard,
+  magicItemCard
+};
+
+/**
+ * Canonical domain → card renderer map
+ * Used by unified renderer dispatcher only
+ */
+export const CARD_RENDERERS = Object.freeze({
+  spells: spellCard,
+  monsters: monsterCard,
+  'magic-items': magicItemCard
+});
+
+/**
+ * Guardrail utility (optional, dev-facing)
+ * Ensures requested domain is registered
+ */
+export function getCardRenderer(domain) {
+  const renderer = CARD_RENDERERS[domain];
+  if (!renderer) {
+    console.warn(`No card renderer registered for domain "${domain}"`);
+    return null;
+  }
+  return renderer;
+}

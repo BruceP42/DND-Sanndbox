@@ -1,0 +1,10 @@
+// norm/verify-<domain>.js
+// V2.0
+
+import { createReporter } from "./helpers/reporter.js";
+import {
+  assertExists,
+  assertType,
+  assertArray
+} from "./helpers/assert.js";
+import { printSummary } from "./helpers/summary.js";

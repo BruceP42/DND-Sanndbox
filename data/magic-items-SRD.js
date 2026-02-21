@@ -14,7 +14,7 @@ export default [
     "id": "mi-SRD-1000",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -33,7 +33,7 @@ export default [
     "id": "mi-SRD-1001",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -50,7 +50,7 @@ export default [
     "id": "mi-SRD-1002",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -69,7 +69,7 @@ export default [
     "id": "mi-SRD-1003",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -88,7 +88,7 @@ export default [
     "id": "mi-SRD-1004",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -107,7 +107,7 @@ export default [
     "id": "mi-SRD-1005",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -126,7 +126,7 @@ export default [
     "id": "mi-SRD-1006",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -145,7 +145,7 @@ export default [
     "id": "mi-SRD-1007",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -164,7 +164,7 @@ export default [
     "id": "mi-SRD-1008",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -204,7 +204,7 @@ export default [
     "id": "mi-SRD-1009",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -223,7 +223,7 @@ export default [
     "id": "mi-SRD-1010",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -242,7 +242,7 @@ export default [
     "id": "mi-SRD-1011",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -262,7 +262,7 @@ export default [
     "id": "mi-SRD-1012",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -281,7 +281,7 @@ export default [
     "id": "mi-SRD-1013",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -300,7 +300,7 @@ export default [
     "id": "mi-SRD-1014",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -331,7 +331,7 @@ export default [
     "id": "mi-SRD-1015",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -351,7 +351,7 @@ export default [
     "id": "mi-SRD-1016",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -370,7 +370,7 @@ export default [
     "id": "mi-SRD-1017",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -391,7 +391,7 @@ export default [
     "id": "mi-SRD-1018",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -426,7 +426,7 @@ export default [
     "id": "mi-SRD-1019",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -448,7 +448,7 @@ export default [
     "id": "mi-SRD-1020",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -469,7 +469,7 @@ export default [
     "id": "mi-SRD-1021",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -524,7 +524,7 @@ export default [
     "id": "mi-SRD-1022",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -557,7 +557,7 @@ export default [
     "id": "mi-SRD-1023",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -590,7 +590,7 @@ export default [
     "id": "mi-SRD-1024",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -623,7 +623,7 @@ export default [
     "id": "mi-SRD-1025",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -644,7 +644,7 @@ export default [
     "id": "mi-SRD-1026",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -669,7 +669,7 @@ export default [
     "id": "mi-SRD-1027",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -696,7 +696,7 @@ export default [
     "id": "mi-SRD-1028",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -715,7 +715,7 @@ export default [
     "id": "mi-SRD-1029",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -734,7 +734,7 @@ export default [
     "id": "mi-SRD-1030",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -753,7 +753,7 @@ export default [
     "id": "mi-SRD-1031",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -772,7 +772,7 @@ export default [
     "id": "mi-SRD-1032",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -791,7 +791,7 @@ export default [
     "id": "mi-SRD-1033",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -810,7 +810,7 @@ export default [
     "id": "mi-SRD-1034",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -831,7 +831,7 @@ export default [
     "id": "mi-SRD-1035",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -850,7 +850,7 @@ export default [
     "id": "mi-SRD-1036",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -869,7 +869,7 @@ export default [
     "id": "mi-SRD-1037",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -889,7 +889,7 @@ export default [
     "id": "mi-SRD-1038",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -908,7 +908,7 @@ export default [
     "id": "mi-SRD-1039",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -930,7 +930,7 @@ export default [
     "id": "mi-SRD-1040",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -950,7 +950,7 @@ export default [
     "id": "mi-SRD-1041",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -969,7 +969,7 @@ export default [
     "id": "mi-SRD-1042",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -988,7 +988,7 @@ export default [
     "id": "mi-SRD-1043",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1008,7 +1008,7 @@ export default [
     "id": "mi-SRD-1044",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1027,7 +1027,7 @@ export default [
     "id": "mi-SRD-1045",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1047,7 +1047,7 @@ export default [
     "id": "mi-SRD-1046",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1080,7 +1080,7 @@ export default [
     "id": "mi-SRD-1047",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1100,7 +1100,7 @@ export default [
     "id": "mi-SRD-1048",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1127,7 +1127,7 @@ export default [
     "id": "mi-SRD-1049",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1147,7 +1147,7 @@ export default [
     "id": "mi-SRD-1050",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1167,7 +1167,7 @@ export default [
     "id": "mi-SRD-1051",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1187,7 +1187,7 @@ export default [
     "id": "mi-SRD-1052",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1207,7 +1207,7 @@ export default [
     "id": "mi-SRD-1053",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1227,7 +1227,7 @@ export default [
     "id": "mi-SRD-1054",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1247,7 +1247,7 @@ export default [
     "id": "mi-SRD-1055",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1266,7 +1266,7 @@ export default [
     "id": "mi-SRD-1056",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1290,7 +1290,7 @@ export default [
     "id": "mi-SRD-1057",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1309,7 +1309,7 @@ export default [
     "id": "mi-SRD-1058",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1328,7 +1328,7 @@ export default [
     "id": "mi-SRD-1059",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1347,7 +1347,7 @@ export default [
     "id": "mi-SRD-1060",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1367,7 +1367,7 @@ export default [
     "id": "mi-SRD-1061",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1386,7 +1386,7 @@ export default [
     "id": "mi-SRD-1062",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1409,7 +1409,7 @@ export default [
     "id": "mi-SRD-1063",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1429,7 +1429,7 @@ export default [
     "id": "mi-SRD-1064",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1449,7 +1449,7 @@ export default [
     "id": "mi-SRD-1065",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1469,7 +1469,7 @@ export default [
     "id": "mi-SRD-1066",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1507,7 +1507,7 @@ export default [
     "id": "mi-SRD-1067",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1528,7 +1528,7 @@ export default [
     "id": "mi-SRD-1068",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1548,7 +1548,7 @@ export default [
     "id": "mi-SRD-1069",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1569,7 +1569,7 @@ export default [
     "id": "mi-SRD-1070",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1592,7 +1592,7 @@ export default [
     "id": "mi-SRD-1071",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1649,7 +1649,7 @@ export default [
     "id": "mi-SRD-1072",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1711,7 +1711,7 @@ export default [
     "id": "mi-SRD-1073",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1731,7 +1731,7 @@ export default [
     "id": "mi-SRD-1074",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1751,7 +1751,7 @@ export default [
     "id": "mi-SRD-1075",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1771,7 +1771,7 @@ export default [
     "id": "mi-SRD-1076",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1804,7 +1804,7 @@ export default [
     "id": "mi-SRD-1077",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1825,7 +1825,7 @@ export default [
     "id": "mi-SRD-1078",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1846,7 +1846,7 @@ export default [
     "id": "mi-SRD-1079",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1867,7 +1867,7 @@ export default [
     "id": "mi-SRD-1080",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1888,7 +1888,7 @@ export default [
     "id": "mi-SRD-1081",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1909,7 +1909,7 @@ export default [
     "id": "mi-SRD-1082",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1930,7 +1930,7 @@ export default [
     "id": "mi-SRD-1083",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1951,7 +1951,7 @@ export default [
     "id": "mi-SRD-1084",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1972,7 +1972,7 @@ export default [
     "id": "mi-SRD-1085",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -1993,7 +1993,7 @@ export default [
     "id": "mi-SRD-1086",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2014,7 +2014,7 @@ export default [
     "id": "mi-SRD-1087",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2034,7 +2034,7 @@ export default [
     "id": "mi-SRD-1088",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2053,7 +2053,7 @@ export default [
     "id": "mi-SRD-1089",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2074,7 +2074,7 @@ export default [
     "id": "mi-SRD-1090",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2094,7 +2094,7 @@ export default [
     "id": "mi-SRD-1091",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2113,7 +2113,7 @@ export default [
     "id": "mi-SRD-1092",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2134,7 +2134,7 @@ export default [
     "id": "mi-SRD-1093",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2154,7 +2154,7 @@ export default [
     "id": "mi-SRD-1094",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2179,7 +2179,7 @@ export default [
     "id": "mi-SRD-1095",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2204,7 +2204,7 @@ export default [
     "id": "mi-SRD-1096",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2223,7 +2223,7 @@ export default [
     "id": "mi-SRD-1097",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2242,7 +2242,7 @@ export default [
     "id": "mi-SRD-1098",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2261,7 +2261,7 @@ export default [
     "id": "mi-SRD-1099",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2280,7 +2280,7 @@ export default [
     "id": "mi-SRD-1100",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2299,7 +2299,7 @@ export default [
     "id": "mi-SRD-1101",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2319,7 +2319,7 @@ export default [
     "id": "mi-SRD-1102",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2338,7 +2338,7 @@ export default [
     "id": "mi-SRD-1103",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2357,7 +2357,7 @@ export default [
     "id": "mi-SRD-1104",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2376,7 +2376,7 @@ export default [
     "id": "mi-SRD-1105",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2410,7 +2410,7 @@ export default [
     "id": "mi-SRD-1106",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2430,7 +2430,7 @@ export default [
     "id": "mi-SRD-1107",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2450,7 +2450,7 @@ export default [
     "id": "mi-SRD-1108",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2470,7 +2470,7 @@ export default [
     "id": "mi-SRD-1109",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2490,7 +2490,7 @@ export default [
     "id": "mi-SRD-1110",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2510,7 +2510,7 @@ export default [
     "id": "mi-SRD-1111",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2531,7 +2531,7 @@ export default [
     "id": "mi-SRD-1112",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2575,7 +2575,7 @@ export default [
     "id": "mi-SRD-1113",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2597,7 +2597,7 @@ export default [
     "id": "mi-SRD-1114",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2629,7 +2629,7 @@ export default [
     "id": "mi-SRD-1115",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2651,7 +2651,7 @@ export default [
     "id": "mi-SRD-1116",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2676,7 +2676,7 @@ export default [
     "id": "mi-SRD-1117",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2698,7 +2698,7 @@ export default [
     "id": "mi-SRD-1118",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2721,7 +2721,7 @@ export default [
     "id": "mi-SRD-1119",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2743,7 +2743,7 @@ export default [
     "id": "mi-SRD-1120",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2765,7 +2765,7 @@ export default [
     "id": "mi-SRD-1121",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2787,7 +2787,7 @@ export default [
     "id": "mi-SRD-1122",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2806,7 +2806,7 @@ export default [
     "id": "mi-SRD-1123",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2829,7 +2829,7 @@ export default [
     "id": "mi-SRD-1124",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2850,7 +2850,7 @@ export default [
     "id": "mi-SRD-1125",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2869,7 +2869,7 @@ export default [
     "id": "mi-SRD-1126",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2892,7 +2892,7 @@ export default [
     "id": "mi-SRD-1127",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2912,7 +2912,7 @@ export default [
     "id": "mi-SRD-1128",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2932,7 +2932,7 @@ export default [
     "id": "mi-SRD-1129",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2951,7 +2951,7 @@ export default [
     "id": "mi-SRD-1130",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2970,7 +2970,7 @@ export default [
     "id": "mi-SRD-1131",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -2989,7 +2989,7 @@ export default [
     "id": "mi-SRD-1132",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3008,7 +3008,7 @@ export default [
     "id": "mi-SRD-1133",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3029,7 +3029,7 @@ export default [
     "id": "mi-SRD-1134",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3051,7 +3051,7 @@ export default [
     "id": "mi-SRD-1135",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3070,7 +3070,7 @@ export default [
     "id": "mi-SRD-1136",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3089,7 +3089,7 @@ export default [
     "id": "mi-SRD-1137",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3114,7 +3114,7 @@ export default [
     "id": "mi-SRD-1138",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3133,7 +3133,7 @@ export default [
     "id": "mi-SRD-1139",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3153,7 +3153,7 @@ export default [
     "id": "mi-SRD-1140",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3173,7 +3173,7 @@ export default [
     "id": "mi-SRD-1141",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3195,7 +3195,7 @@ export default [
     "id": "mi-SRD-1142",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3215,7 +3215,7 @@ export default [
     "id": "mi-SRD-1143",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3242,7 +3242,7 @@ export default [
     "id": "mi-SRD-1144",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3262,7 +3262,7 @@ export default [
     "id": "mi-SRD-1145",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3282,7 +3282,7 @@ export default [
     "id": "mi-SRD-1146",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3302,7 +3302,7 @@ export default [
     "id": "mi-SRD-1147",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3322,7 +3322,7 @@ export default [
     "id": "mi-SRD-1148",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3341,7 +3341,7 @@ export default [
     "id": "mi-SRD-1149",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3360,7 +3360,7 @@ export default [
     "id": "mi-SRD-1150",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3379,7 +3379,7 @@ export default [
     "id": "mi-SRD-1151",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3402,7 +3402,7 @@ export default [
     "id": "mi-SRD-1152",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3441,7 +3441,7 @@ export default [
     "id": "mi-SRD-1153",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3464,7 +3464,7 @@ export default [
     "id": "mi-SRD-1154",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3486,7 +3486,7 @@ export default [
     "id": "mi-SRD-1155",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3508,7 +3508,7 @@ export default [
     "id": "mi-SRD-1156",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3530,7 +3530,7 @@ export default [
     "id": "mi-SRD-1157",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3553,7 +3553,7 @@ export default [
     "id": "mi-SRD-1158",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3575,7 +3575,7 @@ export default [
     "id": "mi-SRD-1159",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3597,7 +3597,7 @@ export default [
     "id": "mi-SRD-1160",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3619,7 +3619,7 @@ export default [
     "id": "mi-SRD-1161",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3641,7 +3641,7 @@ export default [
     "id": "mi-SRD-1162",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3663,7 +3663,7 @@ export default [
     "id": "mi-SRD-1163",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3685,7 +3685,7 @@ export default [
     "id": "mi-SRD-1164",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3709,7 +3709,7 @@ export default [
     "id": "mi-SRD-1165",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3731,7 +3731,7 @@ export default [
     "id": "mi-SRD-1166",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3753,7 +3753,7 @@ export default [
     "id": "mi-SRD-1167",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3775,7 +3775,7 @@ export default [
     "id": "mi-SRD-1168",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3818,7 +3818,7 @@ export default [
     "id": "mi-SRD-1169",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3838,7 +3838,7 @@ export default [
     "id": "mi-SRD-1170",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3857,7 +3857,7 @@ export default [
     "id": "mi-SRD-1171",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3878,7 +3878,7 @@ export default [
     "id": "mi-SRD-1172",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3898,7 +3898,7 @@ export default [
     "id": "mi-SRD-1173",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3918,7 +3918,7 @@ export default [
     "id": "mi-SRD-1174",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3938,7 +3938,7 @@ export default [
     "id": "mi-SRD-1175",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3957,7 +3957,7 @@ export default [
     "id": "mi-SRD-1176",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3976,7 +3976,7 @@ export default [
     "id": "mi-SRD-1177",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -3995,7 +3995,7 @@ export default [
     "id": "mi-SRD-1178",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4022,7 +4022,7 @@ export default [
     "id": "mi-SRD-1179",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4043,7 +4043,7 @@ export default [
     "id": "mi-SRD-1180",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4064,7 +4064,7 @@ export default [
     "id": "mi-SRD-1181",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4085,7 +4085,7 @@ export default [
     "id": "mi-SRD-1182",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4106,7 +4106,7 @@ export default [
     "id": "mi-SRD-1183",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4125,7 +4125,7 @@ export default [
     "id": "mi-SRD-1184",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4148,7 +4148,7 @@ export default [
     "id": "mi-SRD-1185",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4167,7 +4167,7 @@ export default [
     "id": "mi-SRD-1186",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4192,7 +4192,7 @@ export default [
     "id": "mi-SRD-1187",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4211,7 +4211,7 @@ export default [
     "id": "mi-SRD-1188",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4230,7 +4230,7 @@ export default [
     "id": "mi-SRD-1189",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4250,7 +4250,7 @@ export default [
     "id": "mi-SRD-1190",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4282,7 +4282,7 @@ export default [
     "id": "mi-SRD-1191",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4302,7 +4302,7 @@ export default [
     "id": "mi-SRD-1192",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4323,7 +4323,7 @@ export default [
     "id": "mi-SRD-1193",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4342,7 +4342,7 @@ export default [
     "id": "mi-SRD-1194",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4361,7 +4361,7 @@ export default [
     "id": "mi-SRD-1195",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4381,7 +4381,7 @@ export default [
     "id": "mi-SRD-1196",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4400,7 +4400,7 @@ export default [
     "id": "mi-SRD-1197",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4419,7 +4419,7 @@ export default [
     "id": "mi-SRD-1198",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4438,7 +4438,7 @@ export default [
     "id": "mi-SRD-1199",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4457,7 +4457,7 @@ export default [
     "id": "mi-SRD-1200",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4476,7 +4476,7 @@ export default [
     "id": "mi-SRD-1201",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4495,7 +4495,7 @@ export default [
     "id": "mi-SRD-1202",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4516,7 +4516,7 @@ export default [
     "id": "mi-SRD-1203",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4535,7 +4535,7 @@ export default [
     "id": "mi-SRD-1204",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4558,7 +4558,7 @@ export default [
     "id": "mi-SRD-1205",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4577,7 +4577,7 @@ export default [
     "id": "mi-SRD-1206",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4596,7 +4596,7 @@ export default [
     "id": "mi-SRD-1207",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4615,7 +4615,7 @@ export default [
     "id": "mi-SRD-1208",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4634,7 +4634,7 @@ export default [
     "id": "mi-SRD-1209",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4653,7 +4653,7 @@ export default [
     "id": "mi-SRD-1210",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4672,7 +4672,7 @@ export default [
     "id": "mi-SRD-1211",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4699,7 +4699,7 @@ export default [
     "id": "mi-SRD-1212",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4719,7 +4719,7 @@ export default [
     "id": "mi-SRD-1213",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4739,7 +4739,7 @@ export default [
     "id": "mi-SRD-1214",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4759,7 +4759,7 @@ export default [
     "id": "mi-SRD-1215",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4779,7 +4779,7 @@ export default [
     "id": "mi-SRD-1216",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4799,7 +4799,7 @@ export default [
     "id": "mi-SRD-1217",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4819,7 +4819,7 @@ export default [
     "id": "mi-SRD-1218",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4838,7 +4838,7 @@ export default [
     "id": "mi-SRD-1219",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4864,7 +4864,7 @@ export default [
     "id": "mi-SRD-1220",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4883,7 +4883,7 @@ export default [
     "id": "mi-SRD-1221",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4902,7 +4902,7 @@ export default [
     "id": "mi-SRD-1222",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4921,7 +4921,7 @@ export default [
     "id": "mi-SRD-1223",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4940,7 +4940,7 @@ export default [
     "id": "mi-SRD-1224",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4959,7 +4959,7 @@ export default [
     "id": "mi-SRD-1225",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4978,7 +4978,7 @@ export default [
     "id": "mi-SRD-1226",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -4997,7 +4997,7 @@ export default [
     "id": "mi-SRD-1227",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5017,7 +5017,7 @@ export default [
     "id": "mi-SRD-1228",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5048,7 +5048,7 @@ export default [
     "id": "mi-SRD-1229",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5067,7 +5067,7 @@ export default [
     "id": "mi-SRD-1230",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5086,7 +5086,7 @@ export default [
     "id": "mi-SRD-1231",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5105,7 +5105,7 @@ export default [
     "id": "mi-SRD-1232",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5124,7 +5124,7 @@ export default [
     "id": "mi-SRD-1233",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5143,7 +5143,7 @@ export default [
     "id": "mi-SRD-1234",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5162,7 +5162,7 @@ export default [
     "id": "mi-SRD-1235",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5181,7 +5181,7 @@ export default [
     "id": "mi-SRD-1236",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5200,7 +5200,7 @@ export default [
     "id": "mi-SRD-1237",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5219,7 +5219,7 @@ export default [
     "id": "mi-SRD-1238",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5238,7 +5238,7 @@ export default [
     "id": "mi-SRD-1239",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5257,7 +5257,7 @@ export default [
     "id": "mi-SRD-1240",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5276,7 +5276,7 @@ export default [
     "id": "mi-SRD-1241",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5296,7 +5296,7 @@ export default [
     "id": "mi-SRD-1242",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5318,7 +5318,7 @@ export default [
     "id": "mi-SRD-1243",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5339,7 +5339,7 @@ export default [
     "id": "mi-SRD-1244",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5378,7 +5378,7 @@ export default [
     "id": "mi-SRD-1245",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5404,7 +5404,7 @@ export default [
     "id": "mi-SRD-1246",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5430,7 +5430,7 @@ export default [
     "id": "mi-SRD-1247",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5455,7 +5455,7 @@ export default [
     "id": "mi-SRD-1248",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5480,7 +5480,7 @@ export default [
     "id": "mi-SRD-1249",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5499,7 +5499,7 @@ export default [
     "id": "mi-SRD-1250",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5518,7 +5518,7 @@ export default [
     "id": "mi-SRD-1251",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5537,7 +5537,7 @@ export default [
     "id": "mi-SRD-1252",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5556,7 +5556,7 @@ export default [
     "id": "mi-SRD-1253",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5575,7 +5575,7 @@ export default [
     "id": "mi-SRD-1254",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5596,7 +5596,7 @@ export default [
     "id": "mi-SRD-1255",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5615,7 +5615,7 @@ export default [
     "id": "mi-SRD-1256",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5634,7 +5634,7 @@ export default [
     "id": "mi-SRD-1257",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5665,7 +5665,7 @@ export default [
     "id": "mi-SRD-1258",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5684,7 +5684,7 @@ export default [
     "id": "mi-SRD-1259",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5703,7 +5703,7 @@ export default [
     "id": "mi-SRD-1260",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5722,7 +5722,7 @@ export default [
     "id": "mi-SRD-1261",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5741,7 +5741,7 @@ export default [
     "id": "mi-SRD-1262",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5760,7 +5760,7 @@ export default [
     "id": "mi-SRD-1263",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5779,7 +5779,7 @@ export default [
     "id": "mi-SRD-1264",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5798,7 +5798,7 @@ export default [
     "id": "mi-SRD-1265",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5817,7 +5817,7 @@ export default [
     "id": "mi-SRD-1266",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5836,7 +5836,7 @@ export default [
     "id": "mi-SRD-1267",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5855,7 +5855,7 @@ export default [
     "id": "mi-SRD-1268",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5886,7 +5886,7 @@ export default [
     "id": "mi-SRD-1269",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5907,7 +5907,7 @@ export default [
     "id": "mi-SRD-1270",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5926,7 +5926,7 @@ export default [
     "id": "mi-SRD-1271",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5945,7 +5945,7 @@ export default [
     "id": "mi-SRD-1272",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5964,7 +5964,7 @@ export default [
     "id": "mi-SRD-1273",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -5984,7 +5984,7 @@ export default [
     "id": "mi-SRD-1274",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6003,7 +6003,7 @@ export default [
     "id": "mi-SRD-1275",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6022,7 +6022,7 @@ export default [
     "id": "mi-SRD-1276",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6041,7 +6041,7 @@ export default [
     "id": "mi-SRD-1277",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6061,7 +6061,7 @@ export default [
     "id": "mi-SRD-1278",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6085,7 +6085,7 @@ export default [
     "id": "mi-SRD-1279",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6104,7 +6104,7 @@ export default [
     "id": "mi-SRD-1280",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6125,7 +6125,7 @@ export default [
     "id": "mi-SRD-1281",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6152,7 +6152,7 @@ export default [
     "id": "mi-SRD-1282",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6193,7 +6193,7 @@ export default [
     "id": "mi-SRD-1283",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6215,7 +6215,7 @@ export default [
     "id": "mi-SRD-1284",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6238,7 +6238,7 @@ export default [
     "id": "mi-SRD-1285",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6267,7 +6267,7 @@ export default [
     "id": "mi-SRD-1286",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6286,7 +6286,7 @@ export default [
     "id": "mi-SRD-1287",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6307,7 +6307,7 @@ export default [
     "id": "mi-SRD-1288",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6328,7 +6328,7 @@ export default [
     "id": "mi-SRD-1289",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6349,7 +6349,7 @@ export default [
     "id": "mi-SRD-1290",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6370,7 +6370,7 @@ export default [
     "id": "mi-SRD-1291",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6389,7 +6389,7 @@ export default [
     "id": "mi-SRD-1292",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6409,7 +6409,7 @@ export default [
     "id": "mi-SRD-1293",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6428,7 +6428,7 @@ export default [
     "id": "mi-SRD-1294",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6448,7 +6448,7 @@ export default [
     "id": "mi-SRD-1295",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6483,7 +6483,7 @@ export default [
     "id": "mi-SRD-1296",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6504,7 +6504,7 @@ export default [
     "id": "mi-SRD-1297",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6526,7 +6526,7 @@ export default [
     "id": "mi-SRD-1298",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6548,7 +6548,7 @@ export default [
     "id": "mi-SRD-1299",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6570,7 +6570,7 @@ export default [
     "id": "mi-SRD-1300",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6592,7 +6592,7 @@ export default [
     "id": "mi-SRD-1301",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6614,7 +6614,7 @@ export default [
     "id": "mi-SRD-1302",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6636,7 +6636,7 @@ export default [
     "id": "mi-SRD-1303",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6658,7 +6658,7 @@ export default [
     "id": "mi-SRD-1304",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6680,7 +6680,7 @@ export default [
     "id": "mi-SRD-1305",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6702,7 +6702,7 @@ export default [
     "id": "mi-SRD-1306",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6721,7 +6721,7 @@ export default [
     "id": "mi-SRD-1307",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6749,7 +6749,7 @@ export default [
     "id": "mi-SRD-1308",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6777,7 +6777,7 @@ export default [
     "id": "mi-SRD-1309",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6803,7 +6803,7 @@ export default [
     "id": "mi-SRD-1310",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6829,7 +6829,7 @@ export default [
     "id": "mi-SRD-1311",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6853,7 +6853,7 @@ export default [
     "id": "mi-SRD-1312",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6886,7 +6886,7 @@ export default [
     "id": "mi-SRD-1313",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6906,7 +6906,7 @@ export default [
     "id": "mi-SRD-1314",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6934,7 +6934,7 @@ export default [
     "id": "mi-SRD-1315",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6968,7 +6968,7 @@ export default [
     "id": "mi-SRD-1316",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -6993,7 +6993,7 @@ export default [
     "id": "mi-SRD-1317",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7018,7 +7018,7 @@ export default [
     "id": "mi-SRD-1318",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7042,7 +7042,7 @@ export default [
     "id": "mi-SRD-1319",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7066,7 +7066,7 @@ export default [
     "id": "mi-SRD-1320",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7085,7 +7085,7 @@ export default [
     "id": "mi-SRD-1321",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7104,7 +7104,7 @@ export default [
     "id": "mi-SRD-1322",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7125,7 +7125,7 @@ export default [
     "id": "mi-SRD-1323",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7144,7 +7144,7 @@ export default [
     "id": "mi-SRD-1324",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7165,7 +7165,7 @@ export default [
     "id": "mi-SRD-1325",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7185,7 +7185,7 @@ export default [
     "id": "mi-SRD-1326",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7206,7 +7206,7 @@ export default [
     "id": "mi-SRD-1327",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7225,7 +7225,7 @@ export default [
     "id": "mi-SRD-1328",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7246,7 +7246,7 @@ export default [
     "id": "mi-SRD-1329",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7265,7 +7265,7 @@ export default [
     "id": "mi-SRD-1330",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7284,7 +7284,7 @@ export default [
     "id": "mi-SRD-1331",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7303,7 +7303,7 @@ export default [
     "id": "mi-SRD-1332",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7322,7 +7322,7 @@ export default [
     "id": "mi-SRD-1333",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7341,7 +7341,7 @@ export default [
     "id": "mi-SRD-1334",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7360,7 +7360,7 @@ export default [
     "id": "mi-SRD-1335",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7380,7 +7380,7 @@ export default [
     "id": "mi-SRD-1336",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7401,7 +7401,7 @@ export default [
     "id": "mi-SRD-1337",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7421,7 +7421,7 @@ export default [
     "id": "mi-SRD-1338",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7442,7 +7442,7 @@ export default [
     "id": "mi-SRD-1339",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7462,7 +7462,7 @@ export default [
     "id": "mi-SRD-1340",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7482,7 +7482,7 @@ export default [
     "id": "mi-SRD-1341",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7501,7 +7501,7 @@ export default [
     "id": "mi-SRD-1342",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7521,7 +7521,7 @@ export default [
     "id": "mi-SRD-1343",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7541,7 +7541,7 @@ export default [
     "id": "mi-SRD-1344",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7561,7 +7561,7 @@ export default [
     "id": "mi-SRD-1345",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7580,7 +7580,7 @@ export default [
     "id": "mi-SRD-1346",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7599,7 +7599,7 @@ export default [
     "id": "mi-SRD-1347",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7618,7 +7618,7 @@ export default [
     "id": "mi-SRD-1348",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7637,7 +7637,7 @@ export default [
     "id": "mi-SRD-1349",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7656,7 +7656,7 @@ export default [
     "id": "mi-SRD-1350",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7676,7 +7676,7 @@ export default [
     "id": "mi-SRD-1351",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7721,7 +7721,7 @@ export default [
     "id": "mi-SRD-1352",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7740,7 +7740,7 @@ export default [
     "id": "mi-SRD-1353",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7759,7 +7759,7 @@ export default [
     "id": "mi-SRD-1354",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7778,7 +7778,7 @@ export default [
     "id": "mi-SRD-1355",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7797,7 +7797,7 @@ export default [
     "id": "mi-SRD-1356",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7817,7 +7817,7 @@ export default [
     "id": "mi-SRD-1357",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7836,7 +7836,7 @@ export default [
     "id": "mi-SRD-1358",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7856,7 +7856,7 @@ export default [
     "id": "mi-SRD-1359",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7875,7 +7875,7 @@ export default [
     "id": "mi-SRD-1360",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]
@@ -7907,7 +7907,7 @@ export default [
     "id": "mi-SRD-1361",
     "sources": [
       {
-        "source": "SRD 2014",
+        "source": "System Reference Document 2014",
         "page": ""
       }
     ]

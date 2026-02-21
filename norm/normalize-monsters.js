@@ -1,83 +1,92 @@
-// norm/normalize-monsters.js
-
-import fs from "fs";
-import path from "path";
-import normalizeMonsters from "./normalizeMonsters.js";        // default export: normalization function
-import loadDataset from "../loadDataset.js";                   // default export: dataset loader
-import normalizationHeader from "./normalizationHeader.js";    //standard header added to normalized files.
-
-
 /* ---------------------------------------------------------
-   PATHS
+   norm/normalize-monsters.js
+   Version V6.1 – Contract-compliant aggregator
+   normalizeTemplate changed to normalizeWrapper due to recent file name change.
 --------------------------------------------------------- */
+
+import path from "path";
+import url from "url";
+import { normalizeWrapper } from "./normalizeWrapper.js";
+import normalizeMonsters from "./normalizeMonsters.js";
+
+const DOMAIN_NAME = "monsters";
+
 const INPUT_PATH_SRD = path.resolve("./data/monsters-SRD.js");
 const INPUT_PATH_CUSTOM = path.resolve("./data/monsters-custom.js");
-
-// Updated output paths to match the SRD vs Custom convention
 const OUTPUT_PATH_SRD = path.resolve("./data/monsters-SRD.normalized.js");
 const OUTPUT_PATH_CUSTOM = path.resolve("./data/monsters-custom.normalized.js");
 
-/* ---------------------------------------------------------
-   LOAD LEGACY DATA
---------------------------------------------------------- */
-let legacyMonstersSRD, legacyMonstersCustom;
+export default async function normalizeMonstersAggregator(ctx) {
+  if (!ctx || !ctx.reporter) {
+    return [];
+  }
 
-try {
-  legacyMonstersSRD = loadDataset(INPUT_PATH_SRD);
-} catch (err) {
-  console.error(`Failed to load SRD dataset: ${err.message}`);
-  process.exit(1);
-}
+  const { reporter } = ctx;
 
-try {
-  legacyMonstersCustom = loadDataset(INPUT_PATH_CUSTOM);
-} catch (err) {
-  console.error(`Failed to load Custom dataset: ${err.message}`);
-  process.exit(1);
-}
+  try {
+    reporter.info(`[${DOMAIN_NAME}] Starting normalization pipeline...`);
 
-/* ---------------------------------------------------------
-   NORMALIZE
---------------------------------------------------------- */
-let normalizedMonstersSRD, normalizedMonstersCustom;
+    /* -----------------------------------------------------
+       SRD Dataset
+    ----------------------------------------------------- */
+    await normalizeWrapper(
+      `${DOMAIN_NAME}-SRD`,
+      INPUT_PATH_SRD,
+      OUTPUT_PATH_SRD,
+      data =>
+        normalizeMonsters(data, {
+          ...ctx,
+          domain: `${DOMAIN_NAME}-SRD`,
+        })
+    );
 
-try {
-  normalizedMonstersSRD = normalizeMonsters(legacyMonstersSRD);
-} catch (err) {
-  console.error(`Normalization error (SRD): ${err.message}`);
-  process.exit(1);
-}
+    /* -----------------------------------------------------
+       Custom Dataset
+    ----------------------------------------------------- */
+    await normalizeWrapper(
+      `${DOMAIN_NAME}-custom`,
+      INPUT_PATH_CUSTOM,
+      OUTPUT_PATH_CUSTOM,
+      data =>
+        normalizeMonsters(data, {
+          ...ctx,
+          domain: `${DOMAIN_NAME}-custom`,
+        })
+    );
 
-try {
-  normalizedMonstersCustom = normalizeMonsters(legacyMonstersCustom);
-} catch (err) {
-  console.error(`Normalization error (Custom): ${err.message}`);
-  process.exit(1);
-}
+    reporter.info(
+      `[${DOMAIN_NAME}] All datasets normalized successfully.`
+    );
 
-/* ---------------------------------------------------------
-   WRITE OUTPUT (NON-DESTRUCTIVE)
---------------------------------------------------------- */
-try {
-  const outputSRD =
-    normalizationHeader({
-      generator: "norm/normalize-monsters.js",
-      source: "monsters-SRD.js"
-    }) +
-    `export default ${JSON.stringify(normalizedMonstersSRD, null, 2)};\n`;
-  fs.writeFileSync(OUTPUT_PATH_SRD, outputSRD, "utf8");
-  console.log(`✓ Monsters SRD normalized → ${OUTPUT_PATH_SRD}`);
+    /* -----------------------------------------------------
+       Load Aggregated Output
+    ----------------------------------------------------- */
+    const aggregatedPath = path.resolve("./data/monsters.normalized.js");
 
-  const outputCustom =
-    normalizationHeader({
-      generator: "norm/normalize-monsters.js",
-      source: "monsters-custom.js"
-    }) +
-    `export default ${JSON.stringify(normalizedMonstersCustom, null, 2)};\n`;
+    const aggregatedModule = await import(
+      url.pathToFileURL(aggregatedPath).href +
+        `?update=${Date.now()}`
+    );
 
-  fs.writeFileSync(OUTPUT_PATH_CUSTOM, outputCustom, "utf8");
-  console.log(`✓ Monsters Custom normalized → ${OUTPUT_PATH_CUSTOM}`);
-} catch (err) {
-  console.error(`Failed to write output files: ${err.message}`);
-  process.exit(1);
+    const aggregated = aggregatedModule?.default;
+
+    if (!Array.isArray(aggregated)) {
+      reporter.error(
+        `[${DOMAIN_NAME}] Aggregated output is not an array.`
+      );
+      return [];
+    }
+
+    reporter.info(
+      `[${DOMAIN_NAME}] Aggregation complete (${aggregated.length} monster(s)).`
+    );
+
+    return aggregated;
+
+  } catch (err) {
+    reporter.error(
+      `[${DOMAIN_NAME}] ERROR: ${err.message}`
+    );
+    throw err; // let orchestrator decide fatality
+  }
 }

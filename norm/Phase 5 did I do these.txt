@@ -1,0 +1,14 @@
+verify output writing format
+
+or create a unit test harness for the sources domain
+
+or update documentation / mermaid diagrams
+build a migration checklist for converting every domain
+
+update documentation authority statements
+
+add validation that the export exists
+
+add version stamping
+
+or add build metrics
